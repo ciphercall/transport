@@ -1,0 +1,17 @@
+{
+  "all": "All", "in_stock": "In Stock", "issued": "Issued", "returned": "Returned",
+  "warranty_claimed": "Warranty Claimed", "scrapped": "Scrapped", "reserved": "Reserved",
+  "showing_rows": "Showing {{start}} to {{end}} of {{total}}", "first": "First", "previous": "Prev", "next": "Next", "last": "Last",
+  "sales_point": "Sales Point", "not_sales_point": "Not a Sales Point", "unknown_sector": "Unknown Sector", "unknown_product": "Unknown Product",
+  "search_transport_stocks": "Search Transport Stocks", "sector": "Sector", "child_category": "Child Category", "product": "Product",
+  "serial_no": "Serial No", "search_serial": "Search serial...", "serial_status": "Serial Status", "select_sector": "Select Sector", "select_child_category": "Select Child Category", "select_product": "Select Product", "select_serial_status": "Select Serial Status", "start_date": "Start Date", "end_date": "End Date",
+  "search": "Search", "reset": "Reset", "print": "Print", "stock_info": "Stock Information",
+  "total_stock_title": "Total Stock (Latest Closing Balance)", "total_stock_subtitle": "Sector-wise latest closing stock summary by product",
+  "total_issue": "Total Issue", "total_closing": "Total Closing", "product_wise_summary": "Product-wise stock summary", "issue": "Issue", "closing": "Closing",
+  "sl": "SL", "product_id": "Product ID", "issue_qty": "Issue Qty", "closing_balance": "Closing Balance", "total": "Total",
+  "no_stock_data": "No stock data found.", "transport_stocks": "Transport Stocks", "transport_stock_subtitle": "Stock transaction details with batch and quantity information",
+  "search_prompt": "Use the filters above and click Search to view stock data.", "stock_date": "Stock Date", "opening_stock": "Opening Stock",
+  "quantity_short": "Qty", "unit_cost": "Unit Cost", "batch_no": "Batch No", "lock": "Lock", "receive_short": "Rec",
+  "id": "ID", "closing_stock": "Closing Stock", "not_available": "N/A", "go_back": "Go Back", "transport_stock_details": "Transport Stock Details",
+  "date": "Date", "loading": "Loading...", "no_data_found": "No data found", "grand_total": "Grand Total"
+}

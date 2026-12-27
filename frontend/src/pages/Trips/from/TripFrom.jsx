@@ -1,0 +1,212 @@
+import { useEffect, useState } from "react";
+import {
+  InputField,
+  LabelField,
+  DateTimePickerField,
+  SelectField,
+} from "@/components/ui/FromField.jsx";
+import Card from "@/pages/Trips/Card.jsx";
+import { TripType } from "@/data/selectDemoData";
+import Error from "@/pages/Trips/from/Error.jsx";
+import BackButton from "@/components/ui/BackButton.jsx";
+import { handleSidebarCollapsed } from "@/store/layout";
+import { useDispatch } from "react-redux";
+import LoadUnloadPoints from "@/pages/Trips/LoadUnloadPoints";
+import { useTranslation } from "react-i18next";
+
+export default function TripFrom({
+  tripFromData,
+  setTripFromData,
+  validation,
+}) {
+  const { t } = useTranslation("translation", { keyPrefix: "tripBookingPage" });
+  const dispatch = useDispatch();
+  const [dateError, setDateError] = useState("");
+
+  // Auto set start date
+  useEffect(() => {
+    if (!tripFromData.startDateTime) {
+      setTripFromData((prev) => ({
+        ...prev,
+        startDateTime: new Date().toISOString(),
+      }));
+    }
+  }, []);
+
+  // Auto sidebar collapse
+  useEffect(() => {
+    dispatch(handleSidebarCollapsed(true));
+    return () => dispatch(handleSidebarCollapsed(false));
+  }, []);
+
+  // Date validation
+  useEffect(() => {
+    if (!tripFromData.startDateTime || !tripFromData.unloadDateTime) {
+      setDateError("");
+      return;
+    }
+    const start = new Date(tripFromData.startDateTime).getTime();
+    const unload = new Date(tripFromData.unloadDateTime).getTime();
+    if (start === unload)
+      setDateError(t("sameDateError"));
+    else if (unload < start)
+      setDateError(t("unloadAfterLoadError"));
+    else setDateError("");
+  }, [tripFromData.startDateTime, tripFromData.unloadDateTime, t]);
+
+  const handleChange = (eOrName, maybeValue) => {
+    let name, value, inputType;
+    if (eOrName?.target) {
+      ({ name, value, type: inputType } = eOrName.target);
+      if (inputType === "number") value = Number(value);
+    } else if (eOrName?.name) {
+      name = eOrName.name;
+      value = eOrName.value;
+    } else if (typeof eOrName === "string") {
+      name = eOrName;
+      value = maybeValue;
+    } else return;
+
+    setTripFromData((prev) => ({ ...prev, [name]: value }));
+  };
+
+  // Auto generate trip title from point names
+  useEffect(() => {
+    const loadNames = tripFromData.loadPointName || [];
+    const unloadNames = tripFromData.unloadPointName || [];
+
+    if (loadNames.length > 0 && unloadNames.length > 0) {
+      const title = `${loadNames.join(", ")} to ${unloadNames.join(", ")}`;
+      setTripFromData((prev) => ({ ...prev, tripTitle: title }));
+    } else {
+      setTripFromData((prev) => ({ ...prev, tripTitle: "" }));
+    }
+  }, [tripFromData.loadPointName, tripFromData.unloadPointName]);
+
+  return (
+    <>
+      <div className="my-4 flex justify-end gap-4">
+        <BackButton link="/trip-information" label={t("back")} />
+      </div>
+
+      <Card className="shadow-lg" title={t("tripInformation")}>
+        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+          {/* Trip Type */}
+          <div>
+            <LabelField htmlFor="tripType">{t("tripType")}</LabelField>
+            <SelectField
+              name="tripType"
+              value={tripFromData.tripType || ""}
+              onChange={handleChange}
+              options={TripType}
+              placeholder={t("selectTripType")}
+            />
+            {validation?.trip_type && <Error error={validation.trip_type} />}
+          </div>
+
+          {/* Load Date & Time */}
+          <div>
+            <LabelField htmlFor="startDateTime">
+              {t("loadDate")}
+            </LabelField>
+            <DateTimePickerField
+              name="startDateTime"
+              value={tripFromData.startDateTime}
+              onChange={(d) => handleChange("startDateTime", d)}
+            />
+            {dateError && <Error error={dateError} />}
+          </div>
+
+          {/* ✅ Load & Unload Points — fully separate component */}
+          <LoadUnloadPoints
+            tripFromData={tripFromData}
+            setTripFromData={setTripFromData}
+            validation={validation}
+          />
+
+          {/*/!* Unload Date & Time *!/*/}
+          {/*<div>*/}
+          {/*  <LabelField htmlFor="unloadDateTime">*/}
+          {/*    {t("tripInformation.unload_date")}*/}
+          {/*  </LabelField>*/}
+          {/*  <DateTimePickerField*/}
+          {/*    name="unloadDateTime"*/}
+          {/*    value={tripFromData.unloadDateTime}*/}
+          {/*    onChange={(d) => handleChange("unloadDateTime", d)}*/}
+          {/*  />*/}
+          {/*  {dateError && <Error error={dateError} />}*/}
+          {/*</div>*/}
+
+          {/* Trip Title (auto-generated) */}
+          <div>
+            <LabelField htmlFor="tripTitle">{t("tripTitle")}</LabelField>
+            <InputField
+              placeholder={t("autoGenerated")}
+              name="tripTitle"
+              value={tripFromData.tripTitle || ""}
+              disabled
+              className="cursor-not-allowed bg-gray-100 dark:bg-gray-700"
+            />
+          </div>
+
+          {/* Challan Number */}
+          <div>
+            <LabelField htmlFor="challanNumber">
+              {t("challanBillInvoiceNo")}
+            </LabelField>
+            <InputField
+              placeholder={t("enterChallanBillInvoiceNo")}
+              name="challanNumber"
+              value={tripFromData.challanNumber || ""}
+              onChange={handleChange}
+            />
+            {validation?.challan_bill && !tripFromData.challanNumber && (
+              <Error error={validation.challan_bill} />
+            )}
+          </div>
+
+          {/* Order No */}
+          <div>
+            <LabelField htmlFor="orderNo">{t("orderNo")}</LabelField>
+            <InputField
+              type="text"
+              placeholder={t("enterOrderNo")}
+              name="orderNo"
+              value={tripFromData.orderNo || ""}
+              onChange={handleChange}
+            />
+            {validation?.order_no && <Error error={validation.order_no} />}
+          </div>
+
+          {/* Gate Pass No */}
+          <div>
+            <LabelField htmlFor="gatePassNo">{t("gatePassNo")}</LabelField>
+            <InputField
+              type="text"
+              placeholder={t("enterGatePassNo")}
+              name="gatePassNo"
+              value={tripFromData.gatePassNo || ""}
+              onChange={handleChange}
+            />
+            {validation?.gate_pass_no && (
+              <Error error={validation.gate_pass_no} />
+            )}
+          </div>
+
+          {/* Note */}
+          <div>
+            <LabelField htmlFor="note">{t("note")}</LabelField>
+            <InputField
+              type="text"
+              placeholder={t("enterNote")}
+              name="note"
+              value={tripFromData.note || ""}
+              onChange={handleChange}
+            />
+            {validation?.note && <Error error={validation.note} />}
+          </div>
+        </div>
+      </Card>
+    </>
+  );
+}

@@ -1,0 +1,10 @@
+{
+  "are_you_sure": "Are you sure?",
+  "cannot_revert": "You won't be able to revert this!",
+  "confirm_delete": "Yes, delete it!",
+  "cancel": "Cancel",
+  "deleted": "Deleted!",
+  "deleted_message": "The record has been deleted.",
+  "error": "Error",
+  "delete_error": "Failed to delete record. Please try again."
+}

@@ -1,0 +1,82 @@
+{
+  "title": "Search Journal Entry",
+  "select": "Select Option",
+  "noOptions": "No options found",
+  "notAvailable": "N/A",
+  "filters": {
+    "journalNo": "Journal No",
+    "company": "Company",
+    "debitHead": "Debit Head",
+    "creditHead": "Credit Head",
+    "status": "Status",
+    "startDate": "Start Date",
+    "endDate": "End Date"
+  },
+  "statuses": {
+    "pending": "Pending",
+    "approved": "Approved",
+    "rejected": "Rejected"
+  },
+  "actions": {
+    "search": "Search",
+    "reset": "Reset",
+    "print": "Print",
+    "add": "Add Journal Entry",
+    "view": "View",
+    "update": "Update",
+    "goBack": "Go Back"
+  },
+  "noData": "No data found",
+  "print": {
+    "title": "Journal Entry Report",
+    "preparedBy": "Prepared By",
+    "approvedBy": "Approved By"
+  },
+  "form": {
+    "title": "Create Journal",
+    "total": "Total",
+    "entries": "Entries",
+    "fields": {
+      "date": "Date"
+    },
+    "placeholders": {
+      "selectCompany": "Select company",
+      "selectSubgroup": "Select Subgroup",
+      "selectLedger": "Select Ledger"
+    },
+    "table": {
+      "debit": "Debit",
+      "credit": "Credit",
+      "chequeDetails": "Cheque Details",
+      "journalDate": "Journal Date"
+    },
+    "actions": {
+      "create": "Create Journal"
+    },
+    "messages": {
+      "requiredFields": "Please fill in all required fields.",
+      "addAtLeastOne": "Please add at least one journal entry."
+    }
+  },
+  "columns": {
+    "status": "Status",
+    "id": "ID",
+    "voucherNo": "Voucher No",
+    "company": "Company",
+    "debitSubGroup": "Debit Subgroup",
+    "debitLedger": "Debit Ledger",
+    "creditSubGroup": "Credit Subgroup",
+    "creditLedger": "Credit Ledger",
+    "amount": "Amount",
+    "voucherDate": "Voucher Date",
+    "transactionAndReference": "Transaction No & Reference",
+    "transaction": "Transaction",
+    "reference": "Reference",
+    "chequeNoAndDate": "Cheque No & Date",
+    "chequeNo": "Cheque No",
+    "chequeDate": "Cheque Date",
+    "note": "Note",
+    "authorizedBy": "Authorized By",
+    "action": "Action"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ID",
+  "accountClass": "Account Class",
+  "className": "Class Name",
+  "description": "Description",
+  "addAccountClass": "Add Account Class",
+  "enterClassName": "Enter class name",
+  "descriptionPlaceholder": "Enter description details",
+  "create": "Create",
+  "export": "Export",
+  "manageAccountClass": "Manage Account Classes",
+  "createdSuccess": "Account class added successfully!",
+  "somethingWentWrong": "Something went wrong!"
+}

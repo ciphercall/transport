@@ -1,0 +1,165 @@
+import React, { useState, useEffect, useMemo } from "react";
+import Card from "@/components/ui/Card";
+import Th from "@/components/ui/print-table/Th";
+import Td from "@/components/ui/print-table/Td";
+import dayjs from "dayjs";
+
+// Services
+import { Link, useSearchParams } from "react-router-dom";
+import Button from "@/components/ui/Button";
+import LetterHead from "@/components/encaps/print/LetterHead";
+import FpLedgerService from "@/services/FpLedgerService";
+import { sectorLabel } from "@/services/SectorService";
+import { useTranslation } from "react-i18next";
+
+const PrintFpLedger = () => {
+  const { t } = useTranslation("translation", { keyPrefix: "fpLedgerPage" });
+  const columns = useMemo(
+    () => [
+      t("id"),
+      t("sector"),
+      t("product"),
+      t("transaction_id"),
+      t("transaction_type_short"),
+      t("date"),
+      t("quantity"),
+      t("lock_quantity"),
+      t("receive_quantity"),
+      t("issue_quantity"),
+      t("unit_cost"),
+      t("batch_no"),
+      t("closing_balance"),
+      t("remarks"),
+      t("status"),
+    ],
+    [t],
+  );
+  // fp-ledger list
+  const [fpledgers, setFpLedgers] = useState([]);
+
+  // This gets the params from URL
+  const [searchParams] = useSearchParams();
+
+  async function getAll(sp = null) {
+    try {
+      // Declare variables like this
+      let filterSector,
+        filterChildCategory,
+        filterProduct,
+        filterTrType,
+        start,
+        end,
+        page = 1, // Default to page 1 (1-based)
+        limit = 1000;
+      // if sp exists then take the values conditionally
+      if (sp) {
+        filterSector = sp.get("filterSector");
+        filterChildCategory = sp.get("filterChildCategory");
+        filterProduct = sp.get("filterProduct");
+        filterTrType = sp.get("filterTrType");
+        start = sp.get("start");
+        end = sp.get("end");
+      }
+      const data = await new FpLedgerService().getAll(
+        filterSector,
+        filterChildCategory,
+        filterProduct,
+        filterTrType,
+        start,
+        end,
+        page, // Pass 1-based page to API
+        limit,
+      );
+      //setFpLedgers(data);
+      setFpLedgers(data.mergedData);
+    } catch (err) {
+      console.log(err);
+    }
+  }
+
+  function print() {
+    window.print();
+  }
+
+  // Runs once, to get data
+  useEffect(() => {
+    // Call with params from URL
+    getAll(searchParams);
+  }, []);
+
+  // Date range
+  const dateRangeText = React.useMemo(() => {
+    const s = searchParams.get("start");
+    const e = searchParams.get("end");
+
+    const fmt = (d) => dayjs(d).format("MMMM D, YYYY");
+    const hasValid = (d) => !!d && dayjs(d).isValid();
+
+    if (hasValid(s) && hasValid(e)) return `${fmt(s)} - ${fmt(e)}`;
+    if (hasValid(s)) return fmt(s);
+    if (hasValid(e)) return fmt(e);
+    return "";
+  }, [searchParams]);
+
+  return (
+    <div>
+      <LetterHead />
+
+      <div className="flex gap-4 print:hidden">
+        <Button
+          onClick={() => print()}
+          text={t("print")}
+          icon={"heroicons:printer"}
+          className="btn-sm bg-success-600"
+          textColor="text-black"
+        />
+        <Link to="/fp-ledgers">
+          <Button
+            text={t("go_back")}
+            icon={"heroicons:arrow-left"}
+            className="btn-sm bg-primary-600"
+            textColor="text-black"
+          />
+        </Link>
+      </div>
+      <h5 className="print-black text-center">{t("report_title")}</h5>
+      {dateRangeText && (
+        <p className="print:text-black mb-4 text-center text-sm font-bold">
+          {dateRangeText}
+        </p>
+      )}
+      <table className="mt-4 min-w-full table-fixed border-collapse border border-slate-600 dark:border-slate-700">
+        <thead>
+          <tr>
+            {columns.map((column, i) => (
+              <Th key={i}>{column}</Th>
+            ))}
+          </tr>
+        </thead>
+        <tbody className="bg-white">
+          {fpledgers.map((fpl, i) => (
+            <tr key={i}>
+              <Td>{fpl.id}</Td>
+              <Td>{sectorLabel(fpl.sector, "-")}</Td>
+              <Td>{fpl.product?.productName}</Td>
+              <Td>{fpl.transactionId}</Td>
+              <Td>{fpl.trType}</Td>
+              <Td>{fpl.date}</Td>
+              <Td>{fpl.qty}</Td>
+              <Td>{fpl.lockQty}</Td>
+              <Td>{fpl.receiveQty}</Td>
+              <Td>{fpl.issueQty}</Td>
+              <Td>{fpl.unitCost}</Td>
+              <Td>{fpl.batchNo}</Td>
+              <Td>{fpl.closingBalance}</Td>
+              <Td>{fpl.remarks}</Td>
+              <Td>{t(fpl.status, { defaultValue: fpl.status })}</Td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+};
+
+export default PrintFpLedger;

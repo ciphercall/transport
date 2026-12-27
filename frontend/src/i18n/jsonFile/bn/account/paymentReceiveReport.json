@@ -1,0 +1,59 @@
+{
+  "title": "পেমেন্ট গ্রহণ প্রতিবেদন অনুসন্ধান",
+  "select": "নির্বাচন করুন",
+  "noOptions": "কোনো অপশন পাওয়া যায়নি",
+  "filters": {
+    "company": "কোম্পানি",
+    "receiveType": "গ্রহণের ধরন",
+    "dealer": "ডিলার",
+    "paymentFor": "পেমেন্টের কারণ",
+    "bank": "ব্যাংক",
+    "status": "অবস্থা",
+    "startDate": "শুরুর তারিখ",
+    "endDate": "শেষ তারিখ"
+  },
+  "receiveTypes": {
+    "dealer": "ডিলার",
+    "employee": "কর্মচারী",
+    "vendor": "সরবরাহকারী"
+  },
+  "statuses": {
+    "pending": "অপেক্ষমাণ",
+    "approved": "অনুমোদিত",
+    "rejected": "প্রত্যাখ্যাত"
+  },
+  "actions": {
+    "search": "অনুসন্ধান",
+    "reset": "রিসেট",
+    "print": "প্রিন্ট",
+    "goBack": "ফিরে যান"
+  },
+  "selectFilterAlert": "অনুসন্ধানের আগে অন্তত একটি ফিল্টার নির্বাচন করুন।",
+  "noData": "কোনো তথ্য পাওয়া যায়নি",
+  "notAvailable": "প্রযোজ্য নয়",
+  "print": {
+    "title": "পেমেন্ট গ্রহণ প্রতিবেদন",
+    "companyAndVoucher": "কোম্পানি ও ভাউচার",
+    "bankInfo": "ব্যাংকের তথ্য",
+    "transactionAndReference": "লেনদেন ও রেফারেন্স তথ্য",
+    "voucherShort": "ভাউচার",
+    "total": "মোট"
+  },
+  "table": {
+    "id": "আইডি",
+    "voucherNo": "ভাউচার নম্বর",
+    "company": "কোম্পানি",
+    "paymentFor": "পেমেন্টের কারণ",
+    "chartHeadName": "হিসাবের খাত",
+    "receiveDate": "গ্রহণের তারিখ",
+    "bank": "ব্যাংক",
+    "amount": "পরিমাণ",
+    "transaction": "লেনদেন",
+    "chequeInfo": "চেকের তথ্য",
+    "note": "নোট",
+    "transactionId": "লেনদেন আইডি",
+    "reference": "রেফারেন্স",
+    "chequeNo": "চেক নম্বর",
+    "chequeDate": "চেকের তারিখ"
+  }
+}

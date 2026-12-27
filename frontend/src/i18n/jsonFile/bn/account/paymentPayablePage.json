@@ -1,0 +1,128 @@
+{
+  "title": "প্রদেয় পেমেন্টের তথ্য অনুসন্ধান",
+  "select": "নির্বাচন করুন",
+  "noOptions": "কোনো অপশন পাওয়া যায়নি",
+  "notAvailable": "প্রযোজ্য নয়",
+  "unknown": "অজানা",
+  "filters": {
+    "voucherNo": "ভাউচার নম্বর",
+    "dealer": "ডিলার",
+    "bank": "ব্যাংক",
+    "status": "অবস্থা",
+    "startDate": "শুরুর তারিখ",
+    "endDate": "শেষ তারিখ"
+  },
+  "statuses": {
+    "pending": "অপেক্ষমাণ",
+    "approved": "অনুমোদিত",
+    "rejected": "প্রত্যাখ্যাত"
+  },
+  "actions": {
+    "search": "অনুসন্ধান",
+    "reset": "রিসেট",
+    "print": "প্রিন্ট",
+    "add": "প্রদেয় পেমেন্ট যোগ করুন",
+    "view": "দেখুন",
+    "update": "আপডেট করুন",
+    "goBack": "ফিরে যান"
+  },
+  "noData": "কোনো তথ্য পাওয়া যায়নি",
+  "print": {
+    "title": "প্রদেয় পেমেন্ট প্রতিবেদন",
+    "preparedBy": "প্রস্তুতকারী",
+    "approvedBy": "অনুমোদনকারী"
+  },
+  "form": {
+    "title": "প্রদেয় পেমেন্ট তৈরি করুন",
+    "selectInvoice": "ইনভয়েস নির্বাচন করুন",
+    "history": "ইতিহাস",
+    "historyItem": {
+      "journalEntry": "জার্নাল এন্ট্রি",
+      "makeJournal": "জার্নাল তৈরি করুন",
+      "description": "প্রধান শাখা থেকে ৳২,০০০.০০-এর ম্যানুয়াল জার্নাল JOURTEEFF231 ডেমো প্রোডাক্ট দ্বারা তৈরি করা হয়েছে।"
+    },
+    "fields": {
+      "voucherDate": "ভাউচারের তারিখ",
+      "receiverType": "পেমেন্ট গ্রহণকারীর ধরন",
+      "selectReceiver": "গ্রহণকারী নির্বাচন করুন",
+      "balance": "ব্যালেন্স"
+    },
+    "placeholders": {
+      "enterDate": "তারিখ লিখুন",
+      "selectCompany": "কোম্পানি নির্বাচন করুন",
+      "selectPaymentFor": "পেমেন্টের কারণ নির্বাচন করুন",
+      "selectReceiverType": "গ্রহণকারীর ধরন নির্বাচন করুন",
+      "selectReceiver": "গ্রহণকারী নির্বাচন করুন",
+      "selectInvoiceType": "ইনভয়েসের ধরন নির্বাচন করুন",
+      "selectPaymentMode": "পেমেন্ট মাধ্যম নির্বাচন করুন",
+      "selectPaymentType": "পেমেন্টের ধরন নির্বাচন করুন",
+      "enterNote": "নোট লিখুন"
+    },
+    "receiverTypes": {
+      "dealer": "ডিলার",
+      "employee": "কর্মচারী",
+      "vendor": "সরবরাহকারী"
+    },
+    "invoiceTypes": {
+      "withVoucher": "ভাউচারসহ ইনভয়েস",
+      "withoutVoucher": "ভাউচারবিহীন ইনভয়েস"
+    },
+    "paymentModes": {
+      "cash": "নগদ",
+      "onlineBanking": "অনলাইন ব্যাংকিং",
+      "onlineTransfer": "অনলাইন ট্রান্সফার",
+      "mobileBanking": "মোবাইল ব্যাংকিং",
+      "payOrder": "পে-অর্ডার",
+      "cheque": "চেক"
+    },
+    "paymentTypes": {
+      "headOfficeCash": "প্রধান কার্যালয়ের নগদ",
+      "farmCash": "ফার্মের নগদ"
+    },
+    "actions": {
+      "add": "যোগ করুন",
+      "save": "সংরক্ষণ করুন",
+      "remove": "সরান"
+    },
+    "columns": {
+      "serial": "ক্রমিক",
+      "invoiceDate": "ইনভয়েসের তারিখ",
+      "dueDate": "বকেয়ার তারিখ",
+      "products": "পণ্য",
+      "saleId": "বিক্রয় আইডি",
+      "totalAmount": "মোট পরিমাণ",
+      "receiverName": "গ্রহণকারীর নাম",
+      "paymentDate": "পেমেন্টের তারিখ"
+    },
+    "messages": {
+      "addAtLeastOne": "অন্তত একটি প্রদেয় পেমেন্ট এন্ট্রি যোগ করুন।",
+      "created": "প্রদেয় পেমেন্ট সফলভাবে যোগ হয়েছে!",
+      "somethingWentWrong": "কিছু সমস্যা হয়েছে।",
+      "createFailed": "প্রদেয় পেমেন্ট যোগ করা যায়নি।",
+      "requiredFields": "যোগ করার আগে সব আবশ্যক ঘর পূরণ করুন।",
+      "entryAdded": "প্রদেয় পেমেন্ট এন্ট্রি যোগ হয়েছে।",
+      "entryRemoved": "প্রদেয় পেমেন্ট এন্ট্রি সরানো হয়েছে।"
+    }
+  },
+  "columns": {
+    "status": "অবস্থা",
+    "id": "আইডি",
+    "voucherNo": "ভাউচার নম্বর",
+    "company": "কোম্পানি",
+    "dealer": "ডিলার",
+    "amount": "পরিমাণ",
+    "paidDate": "পরিশোধের তারিখ",
+    "paidType": "পরিশোধের ধরন",
+    "paymentType": "পেমেন্টের ধরন",
+    "paymentMode": "পেমেন্ট মাধ্যম",
+    "paymentFor": "পেমেন্টের কারণ",
+    "invoiceType": "ইনভয়েসের ধরন",
+    "transactionNo": "লেনদেন নম্বর",
+    "reference": "রেফারেন্স",
+    "chequeNo": "চেক নম্বর",
+    "chequeDate": "চেকের তারিখ",
+    "note": "নোট",
+    "authorizedBy": "অনুমোদনকারী",
+    "action": "কার্যক্রম"
+  }
+}

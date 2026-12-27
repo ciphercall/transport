@@ -1,0 +1,128 @@
+{
+  "title": "Search Payment Payable Info",
+  "select": "Select Option",
+  "noOptions": "No options found",
+  "notAvailable": "N/A",
+  "unknown": "Unknown",
+  "filters": {
+    "voucherNo": "Voucher No",
+    "dealer": "Dealer",
+    "bank": "Bank",
+    "status": "Status",
+    "startDate": "Start Date",
+    "endDate": "End Date"
+  },
+  "statuses": {
+    "pending": "Pending",
+    "approved": "Approved",
+    "rejected": "Rejected"
+  },
+  "actions": {
+    "search": "Search",
+    "reset": "Reset",
+    "print": "Print",
+    "add": "Add Payment Payable",
+    "view": "View",
+    "update": "Update",
+    "goBack": "Go Back"
+  },
+  "noData": "No data found",
+  "print": {
+    "title": "Payment Payable Report",
+    "preparedBy": "Prepared By",
+    "approvedBy": "Approved By"
+  },
+  "form": {
+    "title": "Create Payment Payable",
+    "selectInvoice": "Select Invoice",
+    "history": "History",
+    "historyItem": {
+      "journalEntry": "Journal Entry",
+      "makeJournal": "Make Journal",
+      "description": "A manual journal JOURTEEFF231 for ৳2,000.00 was created from the main branch by demo product."
+    },
+    "fields": {
+      "voucherDate": "Voucher Date",
+      "receiverType": "Payment Receiver Type",
+      "selectReceiver": "Select Receiver",
+      "balance": "Balance"
+    },
+    "placeholders": {
+      "enterDate": "Enter Date",
+      "selectCompany": "Select Company Name",
+      "selectPaymentFor": "Select Payment For",
+      "selectReceiverType": "Select Receiver Type",
+      "selectReceiver": "Select Receiver",
+      "selectInvoiceType": "Select Invoice Type",
+      "selectPaymentMode": "Select Payment Mode",
+      "selectPaymentType": "Select Payment Type",
+      "enterNote": "Enter any note"
+    },
+    "receiverTypes": {
+      "dealer": "Dealer",
+      "employee": "Employee",
+      "vendor": "Vendor"
+    },
+    "invoiceTypes": {
+      "withVoucher": "Invoice With Voucher",
+      "withoutVoucher": "Invoice Without Voucher"
+    },
+    "paymentModes": {
+      "cash": "Cash",
+      "onlineBanking": "Online Banking",
+      "onlineTransfer": "Online Transfer",
+      "mobileBanking": "Mobile Banking",
+      "payOrder": "Pay Order",
+      "cheque": "Cheque"
+    },
+    "paymentTypes": {
+      "headOfficeCash": "Head Office Cash",
+      "farmCash": "Farm Cash"
+    },
+    "actions": {
+      "add": "Add",
+      "save": "Save",
+      "remove": "Remove"
+    },
+    "columns": {
+      "serial": "SL",
+      "invoiceDate": "Invoice Date",
+      "dueDate": "Due Date",
+      "products": "Products",
+      "saleId": "Sale ID",
+      "totalAmount": "Total Amount",
+      "receiverName": "Receiver Name",
+      "paymentDate": "Payment Date"
+    },
+    "messages": {
+      "addAtLeastOne": "Please add at least one payment payable entry.",
+      "created": "Payment payable added successfully!",
+      "somethingWentWrong": "Something went wrong.",
+      "createFailed": "Failed to add payment payable.",
+      "requiredFields": "Please fill in all required fields before adding.",
+      "entryAdded": "Payment payable entry added.",
+      "entryRemoved": "Payment payable entry removed."
+    }
+  },
+  "columns": {
+    "status": "Status",
+    "id": "ID",
+    "voucherNo": "Voucher No",
+    "company": "Company",
+    "dealer": "Dealer",
+    "amount": "Amount",
+    "paidDate": "Paid Date",
+    "paidType": "Paid Type",
+    "paymentType": "Payment Type",
+    "paymentMode": "Payment Mode",
+    "paymentFor": "Payment For",
+    "invoiceType": "Invoice Type",
+    "transactionNo": "Transaction No",
+    "reference": "Reference",
+    "chequeNo": "Cheque No",
+    "chequeDate": "Cheque Date",
+    "note": "Note",
+    "authorizedBy": "Authorized By",
+    "action": "Action"
+  }
+}

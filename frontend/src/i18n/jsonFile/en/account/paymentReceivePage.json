@@ -1,0 +1,190 @@
+{
+  "searchTitle": "Search Payment Receive Info",
+  "manageTitle": "Manage Payment Receive",
+  "statusUpdateTitle": "Update Payment Receive Status",
+  "notAvailable": "N/A",
+  "noData": "There are no records to display",
+  "placeholders": {
+    "select": "Select..."
+  },
+  "fields": {
+    "voucherNo": "Voucher No",
+    "dealer": "Dealer",
+    "company": "Company",
+    "paymentFor": "Payment For",
+    "paymentType": "Payment Type",
+    "status": "Status",
+    "startDate": "Start Date",
+    "endDate": "End Date"
+  },
+  "actions": {
+    "search": "Search",
+    "reset": "Reset",
+    "print": "Print",
+    "add": "Add Payment Receive",
+    "view": "View",
+    "update": "Update",
+    "delete": "Delete",
+    "goBack": "Go Back"
+  },
+  "statuses": {
+    "pending": "Pending",
+    "approved": "Approved",
+    "rejected": "Rejected"
+  },
+  "columns": {
+    "status": "Status",
+    "id": "ID",
+    "voucher": "Voucher",
+    "companyPaymentFor": "Company & Payment For",
+    "dealer": "Dealer",
+    "bank": "Bank",
+    "amount": "Amount",
+    "transactionDetails": "Transaction Details",
+    "paymentInfo": "Payment Info",
+    "note": "Note",
+    "authBy": "Authorized By",
+    "action": "Action"
+  },
+  "labels": {
+    "voucherNo": "Voucher No",
+    "voucherDate": "Voucher Date",
+    "company": "Company",
+    "paymentFor": "Payment For",
+    "receiveType": "Receive Type",
+    "paymentMode": "Payment Mode",
+    "invoiceType": "Invoice Type",
+    "transactionNo": "Transaction No",
+    "reference": "Reference",
+    "chequeNo": "Cheque No",
+    "date": "Date"
+  },
+  "bulk": {
+    "title": "Multi-select Status",
+    "selectOption": "Select an option",
+    "updating": "Updating...",
+    "updateStatus": "Update Status"
+  },
+  "messages": {
+    "selectRecordStatus": "Please select at least one record and a status.",
+    "statusesUpdated": "Statuses updated successfully.",
+    "statusUpdateError": "Error updating statuses:",
+    "statusUpdated": "Status updated successfully.",
+    "error": "Something went wrong.",
+    "deleteConfirm": "Are you sure you want to delete this payment receive?"
+  },
+  "unknown": "Unknown",
+  "paymentModes": {
+    "Cash": "Cash",
+    "Bank Transfer": "Bank Transfer",
+    "Cheque": "Cheque",
+    "Check": "Cheque",
+    "Online Banking": "Online Banking",
+    "Online Transfer": "Online Transfer",
+    "Mobile Banking": "Mobile Banking",
+    "Pay Order": "Pay Order",
+    "DD": "Demand Draft",
+    "TT": "Telegraphic Transfer"
+  },
+  "print": {
+    "title": "Payment Receive",
+    "voucherShort": "Voucher",
+    "total": "Total",
+    "noData": "No data available",
+    "preparedBy": "Prepared By",
+    "approvedBy": "Approved By",
+    "columns": {
+      "sn": "SN",
+      "companyVoucher": "Company & Voucher",
+      "paymentFor": "Payment For",
+      "dealer": "Dealer",
+      "amount": "Amount",
+      "bankInfo": "Bank Info",
+      "voucherDate": "Voucher Date",
+      "receiveType": "Receive Type",
+      "invoiceType": "Invoice Type",
+      "paymentMode": "Payment Mode",
+      "transactionReference": "Transaction & Reference",
+      "cheque": "Cheque"
+    }
+  },
+  "create": {
+    "title": "Create Payment Receive",
+    "selectInvoice": "Select Invoice",
+    "fields": {
+      "voucherNo": "Voucher No",
+      "voucherDate": "Voucher Date",
+      "company": "Company",
+      "paymentFor": "Payment For",
+      "receiverType": "Payment Receiver Type",
+      "selectReceiver": "Select Receiver",
+      "balance": "Balance",
+      "invoiceType": "Invoice Type",
+      "paymentMode": "Payment Mode",
+      "paymentType": "Payment Type",
+      "reference": "Reference",
+      "amount": "Amount",
+      "chequeNo": "Cheque No",
+      "chequeDate": "Cheque Date",
+      "transactionId": "Transaction ID",
+      "note": "Note"
+    },
+    "placeholders": {
+      "date": "Enter date",
+      "company": "Select company",
+      "paymentFor": "Select payment purpose",
+      "receiverType": "Select receiver type",
+      "invoiceType": "Select invoice type",
+      "paymentMode": "Select payment mode",
+      "paymentType": "Select payment type",
+      "note": "Enter a note"
+    },
+    "receiverTypes": {
+      "dealer": "Receive from Dealer",
+      "employee": "Receive from Employee",
+      "vendor": "Receive from Vendor"
+    },
+    "invoiceTypes": {
+      "withVoucher": "Invoice With Voucher",
+      "withoutVoucher": "Invoice Without Voucher"
+    },
+    "actions": {
+      "add": "Add",
+      "save": "Save"
+    },
+    "columns": {
+      "sl": "SL",
+      "id": "ID",
+      "invoiceDate": "Invoice Date",
+      "dueDate": "Due Date",
+      "products": "Products",
+      "saleId": "Sale ID",
+      "totalAmount": "Total Amount",
+      "receiverType": "Receiver Type",
+      "receiverName": "Receiver Name",
+      "voucherDate": "Voucher Date",
+      "invoiceType": "Invoice Type",
+      "paymentFor": "Payment For",
+      "paymentMode": "Payment Mode",
+      "paymentType": "Payment Type",
+      "transactionId": "Transaction ID",
+      "chequeNo": "Cheque No",
+      "chequeDate": "Cheque Date",
+      "remove": "Remove"
+    },
+    "messages": {
+      "addEntry": "Please add at least one payment receive entry.",
+      "created": "Payment receive added successfully.",
+      "createError": "Failed to add payment receive.",
+      "requiredFields": "Please fill in all required fields before adding.",
+      "entryAdded": "Payment receive entry added.",
+      "entryRemoved": "Payment receive entry removed."
+    },
+    "history": {
+      "title": "History",
+      "journalEntry": "Journal Entry",
+      "makeJournal": "Make Journal",
+      "description": "A manual journal entry from the main branch was created."
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "আইডি",
+  "accountSubGroup": "অ্যাকাউন্ট সাব গ্রুপ",
+  "subGroupName": "সাব গ্রুপের নাম",
+  "group": "গ্রুপ",
+  "description": "বিবরণ",
+  "action": "কার্যক্রম",
+  "addAccountSubGroup": "অ্যাকাউন্ট সাব গ্রুপ যোগ করুন",
+  "updateAccountSubGroup": "অ্যাকাউন্ট সাব গ্রুপ হালনাগাদ করুন",
+  "enterSubGroupName": "সাব গ্রুপের নাম লিখুন",
+  "selectGroup": "গ্রুপ নির্বাচন করুন",
+  "descriptionPlaceholder": "বিবরণ লিখুন",
+  "create": "তৈরি করুন",
+  "update": "হালনাগাদ করুন",
+  "export": "এক্সপোর্ট",
+  "manageAccountSubGroups": "অ্যাকাউন্ট সাব গ্রুপ ব্যবস্থাপনা",
+  "createdSuccess": "অ্যাকাউন্ট সাব গ্রুপ সফলভাবে যোগ করা হয়েছে!",
+  "updatedSuccess": "অ্যাকাউন্ট সাব গ্রুপ সফলভাবে হালনাগাদ করা হয়েছে!",
+  "somethingWentWrong": "কিছু একটা সমস্যা হয়েছে!"
+}

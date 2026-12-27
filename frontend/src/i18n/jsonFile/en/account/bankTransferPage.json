@@ -1,0 +1,152 @@
+{
+  "searchTitle": "Search Bank Transfer Info",
+  "statusUpdateTitle": "Bank Transfer Status Update",
+  "loading": "Loading...",
+  "notAvailable": "N/A",
+  "fields": {
+    "btInfoId": "Bank Transfer ID",
+    "transferMode": "Transfer Mode",
+    "status": "Status",
+    "startDate": "Start Date",
+    "endDate": "End Date"
+  },
+  "actions": {
+    "selectOption": "Select Option",
+    "search": "Search",
+    "reset": "Reset",
+    "print": "Print",
+    "add": "Add Bank Transfer",
+    "details": "Details",
+    "update": "Update",
+    "delete": "Delete",
+    "goBack": "Go Back",
+    "addItem": "Add",
+    "create": "Create"
+  },
+  "statuses": {
+    "approved": "Approved",
+    "declined": "Declined",
+    "pending": "Pending"
+  },
+  "transferModes": {
+    "Cash": "Cash",
+    "Online Banking": "Online Banking",
+    "Online Transfer": "Online Transfer",
+    "Mobile Banking": "Mobile Banking",
+    "Pay Order": "Pay Order",
+    "Check": "Cheque",
+    "DD": "Demand Draft",
+    "TT": "Telegraphic Transfer"
+  },
+  "columns": {
+    "id": "ID",
+    "btrId": "BTR ID",
+    "transferDate": "Transfer Date",
+    "bankFrom": "Bank From",
+    "bankTo": "Bank To",
+    "transferType": "Transfer Type",
+    "transferPurpose": "Transfer Purpose",
+    "transferMode": "Transfer Mode",
+    "transactionId": "Transaction ID",
+    "chequeNo": "Cheque No",
+    "chequeDate": "Cheque Date",
+    "amount": "Amount",
+    "note": "Note",
+    "authBy": "Authorized By",
+    "status": "Status",
+    "action": "Action"
+  },
+  "details": {
+    "title": "Bank Transfer Details",
+    "btrId": "Bank Transfer ID",
+    "bankFrom": "Bank From",
+    "transferPurpose": "Transfer Purpose",
+    "chequeNo": "Cheque No",
+    "transactionId": "Transaction ID",
+    "note": "Note",
+    "entryBy": "Entry By",
+    "transferDate": "Transfer Date",
+    "bankTo": "Bank To",
+    "transferMode": "Transfer Mode",
+    "chequeDate": "Cheque Date",
+    "transferType": "Transfer Type",
+    "amount": "Amount",
+    "approvedBy": "Approved By"
+  },
+  "messages": {
+    "statusUpdated": "Status updated successfully.",
+    "updated": "Bank Transfer updated successfully",
+    "error": "Something went wrong.",
+    "deleteConfirm": "Are you sure you want to delete this bank transfer?",
+    "created": "Bank transfer added successfully."
+  },
+  "print": {
+    "title": "Bank Transfer",
+    "noData": "No data available"
+  },
+  "purposes": {
+    "Salary": "Salary",
+    "Personal": "Personal"
+  },
+  "transferTypes": {
+    "Salary Transfer": "Salary Transfer",
+    "Fee Payment": "Fee Payment",
+    "Interbank Transfer": "Interbank Transfer"
+  },
+  "supplements": {
+    "salesPoint": "Sales Point",
+    "notSalesPoint": "Not Sales Point"
+  },
+  "update": {
+    "title": "Update Bank Transfer Info"
+  },
+  "create": {
+    "title": "Create Bank Transfer",
+    "fields": {
+      "btrId": "Bank Transfer ID",
+      "transferDate": "Transfer Date",
+      "fromBank": "From Bank",
+      "toBank": "To Bank",
+      "balance": "Balance",
+      "transferPurpose": "Transfer Purpose",
+      "transferMode": "Transfer Mode",
+      "transferType": "Transfer Type",
+      "note": "Note",
+      "chequeNo": "Cheque No",
+      "chequeDate": "Cheque Date",
+      "transactionId": "Transaction ID",
+      "amount": "Amount"
+    },
+    "placeholders": {
+      "fromBank": "Select source bank",
+      "toBank": "Select destination bank",
+      "balance": "Bank balance",
+      "transferPurpose": "Select transfer purpose",
+      "transferMode": "Select transfer mode",
+      "transferType": "Select transfer type",
+      "note": "Enter a note",
+      "chequeNo": "Enter cheque number",
+      "chequeDate": "Select cheque date",
+      "transactionId": "Enter transaction ID",
+      "amount": "Enter amount"
+    },
+    "columns": {
+      "sl": "SL",
+      "fromBank": "From Bank",
+      "toBank": "To Bank",
+      "purpose": "Purpose",
+      "mode": "Mode",
+      "date": "Date",
+      "chequeInfo": "Cheque Info",
+      "transactionId": "Transaction ID",
+      "amount": "Amount",
+      "remove": "Remove"
+    },
+    "history": {
+      "title": "History",
+      "journalEntry": "Journal Entry",
+      "makeJournal": "Make Journal",
+      "description": "A manual journal entry from the main branch was created."
+    }
+  }
+}

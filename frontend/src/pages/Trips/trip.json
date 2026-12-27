@@ -1,0 +1,689 @@
+{
+  "data": [
+    {
+      "id": 5,
+      "encrypt": "68f64fd581ec1",
+      "parent_id": null,
+      "type": "deposit",
+      "client_id": "2",
+      "department_id": "2",
+      "vendor_id": null,
+      "trip_id": "oct25-1",
+      "challan_number": "121212",
+      "coach_number": null,
+      "start_date_time": "2025-10-20 00:00:00",
+      "unload_date_time": "2025-10-23 00:00:00",
+      "account_take_date_time": null,
+      "box": "0.00",
+      "weight": "0.00",
+      "unit_id": null,
+      "goods": "About goods",
+      "buyer_name": null,
+      "buyer_code": null,
+      "order_no": null,
+      "depu_change_bill": "0.00",
+      "gate_pass_no": null,
+      "lock_no": null,
+      "load_point_reach_time": null,
+      "note": "Note optional sdsdsd",
+      "note_color": null,
+      "booking_agent_contract_amount": null,
+      "duty_id": "1",
+      "qty": "1200",
+      "client_bill": "none",
+      "vendor_bill": "none",
+      "archive": "no",
+      "ba_id": null,
+      "company_id": "1",
+      "created_by": "2",
+      "updated_by": "2",
+      "created_at": "2025-10-20T15:05:57.000000Z",
+      "updated_at": "2025-10-20T15:06:44.000000Z",
+      "deleted_at": null,
+      "general_expenses_sum_amount": "242424.00",
+      "oil_expenses_sum_amount": "1120.00",
+      "staff_bills_sum_amount": null,
+      "client_bills_sum_amount": "2242424.00",
+      "client_payments_sum_amount": "66868.00",
+      "vendor_bill_owns_sum_amount": "242424.00",
+      "vendor_payment_owns_sum_amount": "248079.00",
+      "vendor_bills_sum_amount": null,
+      "vendor_payments_sum_amount": null,
+      "general_expenses": [
+        {
+          "challan_id": "5",
+          "expense_id": "1",
+          "amount": "121212.00",
+          "note": "",
+          "postedBy": "Tanvir",
+          "voucher_number": "wedf1212",
+          "date_time": "2025-10-20 00:00:00",
+          "sub_info": "",
+          "expense_info": {
+            "id": 1,
+            "name": "Route cost"
+          }
+        },
+        {
+          "challan_id": "5",
+          "expense_id": "4",
+          "amount": "121212.00",
+          "postedBy": "Tanvir",
+          "voucher_number": "wedf1212",
+          "note": "",
+          "date_time": "2025-10-20 00:00:00",
+          "sub_info": "",
+          "expense_info": {
+            "id": 4,
+            "name": "Labour"
+          }
+        }
+      ],
+      "has_child": false,
+      "child_own_vendor_payment_sum": 0,
+      "parent_trip": null,
+      "own_vehicle": {
+        "id": 2,
+        "challan_id": "5",
+        "vehicle_id": "3",
+        "driver_id": "3",
+        "helper_id": "6",
+        "vehicle_type_id": "5",
+        "vehicle_size_id": "1",
+        "vehicle_info": {
+          "id": 3,
+          "number_plate": "DHK-5496"
+        },
+        "driver_info": {
+          "id": 3,
+          "name": "Salim Hossain",
+          "phone": "01714078743"
+        },
+        "helper_info": {
+          "id": 6,
+          "name": "Sohan",
+          "phone": "01714078743"
+        },
+        "type_info": {
+          "id": 5,
+          "name": "Jeep"
+        },
+        "size_info": {
+          "id": 1,
+          "name": "7 Feet"
+        }
+      },
+      "rental_vehicle": null,
+      "duty_info": {
+        "id": 1,
+        "name": "ISD"
+      },
+      "client_info": {
+        "id": 2,
+        "encrypt": "68b292ce75e56",
+        "sort": "1",
+        "name": "Client name 2",
+        "phone": "01714078743",
+        "address": "\u09e8\u09ed\u09ea, \u09a4\u09c7\u099c\u0997\u09be\u0981\u0993 \u0987\u09a8\u09cd\u09a1\u09be\u09b8\u09cd\u099f\u09cd\u09b0\u09bf\u09df\u09be\u09b2 \u098f\u09b0\u09bf\u09df\u09be, \u09a2\u09be\u0995\u09be",
+        "note": null,
+        "status": "active",
+        "balance": "0.00",
+        "date": null,
+        "report_name": "akij_plastic",
+        "challan_number_req": "no",
+        "box_qty_req": "no",
+        "company_id": "1",
+        "created_by": "1",
+        "updated_by": null,
+        "created_at": null,
+        "updated_at": null,
+        "deleted_at": null
+      },
+      "dept_info": {
+        "id": 2,
+        "name": "Dept. 2"
+      },
+      "client_bills": [
+        {
+          "id": 7,
+          "encrypt": "68f64fd5c41e0",
+          "purposeable_type": "challans",
+          "purposeable_id": "5",
+          "client_id": "2",
+          "bill_id": "3",
+          "voucher_number": "989898",
+          "date_time": "2025-10-20 00:00:00",
+          "qty": null,
+          "amount": "2121212.00",
+          "note": "fghgfhgh",
+          "company_id": "1",
+          "created_by": "2",
+          "updated_by": null,
+          "postedBy": "Tanvir",
+          "created_at": "2025-10-20T15:05:57.000000Z",
+          "updated_at": "2025-10-20T15:05:57.000000Z",
+          "deleted_at": null,
+          "bill_info": {
+            "id": 3,
+            "name": "Fuel cost"
+          }
+        },
+        {
+          "id": 8,
+          "encrypt": "68f64fd5c546c",
+          "purposeable_type": "challans",
+          "purposeable_id": "5",
+          "client_id": "2",
+          "bill_id": "2",
+          "voucher_number": "989898",
+          "date_time": "2025-10-20 00:00:00",
+          "qty": null,
+          "amount": "121212.00",
+          "note": "cgfdgdfgdfg",
+          "company_id": "1",
+          "created_by": "2",
+          "postedBy": "Tanvir",
+          "updated_by": null,
+          "created_at": "2025-10-20T15:05:57.000000Z",
+          "updated_at": "2025-10-20T15:05:57.000000Z",
+          "deleted_at": null,
+          "bill_info": {
+            "id": 2,
+            "name": "Demurrage"
+          }
+        }
+      ],
+      "client_payments": [
+        {
+          "id": 3,
+          "encrypt": "68f72fbb20230",
+          "purposeable_type": "challans",
+          "purposeable_id": "5",
+          "client_id": "2",
+          "payment_id": "2",
+          "voucher_number": "121212",
+          "date_time": "2025-10-20 00:00:00",
+          "amount": "1212.00",
+          "note": "sdsdfdsf",
+          "company_id": "1",
+          "created_by": "2",
+          "updated_by": null,
+          "created_at": "2025-10-21T07:01:15.000000Z",
+          "updated_at": "2025-10-21T07:01:15.000000Z",
+          "deleted_at": null,
+          "payment_info": {
+            "id": 2,
+            "name": "Regular"
+          }
+        },
+        {
+          "id": 4,
+          "encrypt": "68f72fcea1fbc",
+          "purposeable_type": "challans",
+          "purposeable_id": "5",
+          "client_id": "2",
+          "payment_id": "1",
+          "voucher_number": "56565",
+          "date_time": "2025-10-20 00:00:00",
+          "amount": "65656.00",
+          "note": "jkjkjk",
+          "company_id": "1",
+          "created_by": "2",
+          "updated_by": null,
+          "created_at": "2025-10-21T07:01:34.000000Z",
+          "updated_at": "2025-10-21T07:01:34.000000Z",
+          "deleted_at": null,
+          "payment_info": {
+            "id": 1,
+            "name": "Advance"
+          }
+        }
+      ],
+      "vendor_bill_owns": [
+        {
+          "id": 1,
+          "postedBy": "Tanvir",
+          "encrypt": "68f64fd5c2071",
+          "purposeable_type": "challans",
+          "purposeable_id": "5",
+          "bill_id": "2",
+          "voucher_number": "voucher number",
+          "date_time": "2025-10-20 00:00:00",
+          "amount": "121212.00",
+          "note": "zxczxczxcxzcxzc",
+          "company_id": "1",
+          "created_by": "2",
+          "updated_by": null,
+          "created_at": "2025-10-20T15:05:57.000000Z",
+          "updated_at": "2025-10-20T15:05:57.000000Z",
+          "deleted_at": null,
+          "bill_info": {
+            "id": 2,
+            "name": "Demurrage"
+          }
+        },
+        {
+          "id": 2,
+          "postedBy": "Tanvir",
+          "encrypt": "68f64fd5c32d7",
+          "purposeable_type": "challans",
+          "purposeable_id": "5",
+          "bill_id": "4",
+          "voucher_number": "voucher number",
+          "date_time": "2025-10-20 00:00:00",
+          "amount": "121212.00",
+          "note": "zxcxzcxzcxzcxzc",
+          "company_id": "1",
+          "created_by": "2",
+          "updated_by": null,
+          "created_at": "2025-10-20T15:05:57.000000Z",
+          "updated_at": "2025-10-20T15:05:57.000000Z",
+          "deleted_at": null,
+          "bill_info": {
+            "id": 4,
+            "name": "Extra kilometer"
+          }
+        }
+      ],
+      "vendor_payment_owns": [
+        {
+          "id": 1,
+          "encrypt": "68f73001820ca",
+          "purposeable_type": "challans",
+          "purposeable_id": "5",
+          "payment_id": "1",
+          "voucher_number": "23232333",
+          "date_time": "2025-10-20 00:00:00",
+          "amount": "232323.00",
+          "note": "3232323",
+          "company_id": "1",
+          "created_by": "2",
+          "updated_by": null,
+          "created_at": "2025-10-21T07:02:25.000000Z",
+          "updated_at": "2025-10-21T07:02:25.000000Z",
+          "deleted_at": null,
+          "payment_info": {
+            "id": 1,
+            "name": "Advance"
+          }
+        },
+        {
+          "id": 2,
+          "encrypt": "68f7300e20a40",
+          "purposeable_type": "challans",
+          "purposeable_id": "5",
+          "payment_id": "2",
+          "voucher_number": "787878",
+          "date_time": "2025-10-20 00:00:00",
+          "amount": "7878.00",
+          "note": "fhgfhfghgf",
+          "company_id": "1",
+          "created_by": "2",
+          "updated_by": null,
+          "created_at": "2025-10-21T07:02:38.000000Z",
+          "updated_at": "2025-10-21T07:02:38.000000Z",
+          "deleted_at": null,
+          "payment_info": {
+            "id": 2,
+            "name": "Regular"
+          }
+        },
+        {
+          "id": 3,
+          "encrypt": "68f7300f9c81d",
+          "purposeable_type": "challans",
+          "purposeable_id": "5",
+          "payment_id": "2",
+          "voucher_number": "787878",
+          "date_time": "2025-10-20 00:00:00",
+          "amount": "7878.00",
+          "note": "fhgfhfghgf",
+          "company_id": "1",
+          "created_by": "2",
+          "updated_by": null,
+          "created_at": "2025-10-21T07:02:39.000000Z",
+          "updated_at": "2025-10-21T07:02:39.000000Z",
+          "deleted_at": null,
+          "payment_info": {
+            "id": 2,
+            "name": "Regular"
+          }
+        }
+      ],
+      "vendor_bills": [],
+      "vendor_payments": [],
+      "staff_bills": [],
+      "staff_payments": [],
+      "oil_expenses": [
+        {
+          "id": 4,
+          "encrypt": "68f72e4b9b6f3",
+          "vendor_id": "2",
+          "vehicle_id": "3",
+          "challan_id": "5",
+          "voucher_number": "545",
+          "date_time": "2025-10-20 00:00:00",
+          "liter": "4545.00",
+          "rate": "121.00",
+          "amount": "560.00",
+          "paid": "44440.00",
+          "note": "fdgdfgdf",
+          "company_id": "1",
+          "created_by": "2",
+          "updated_by": null,
+          "created_at": "2025-10-21T06:55:07.000000Z",
+          "updated_at": "2025-10-21T06:55:07.000000Z",
+          "deleted_at": null
+        },
+        {
+          "id": 5,
+          "encrypt": "68f72e5b12d14",
+          "vendor_id": "2",
+          "vehicle_id": "3",
+          "challan_id": "5",
+          "voucher_number": "545",
+          "date_time": "2025-10-20 00:00:00",
+          "liter": "4545.00",
+          "rate": "121.00",
+          "amount": "560.00",
+          "paid": "44440.00",
+          "note": "gggggg",
+          "company_id": "1",
+          "created_by": "2",
+          "updated_by": null,
+          "created_at": "2025-10-21T06:55:23.000000Z",
+          "updated_at": "2025-10-21T06:55:23.000000Z",
+          "deleted_at": null
+        }
+      ],
+      "unit_info": null,
+      "points": [
+        {
+          "id": 2,
+          "name": "Savar, DHK",
+          "pivot": {
+            "challan_id": "5",
+            "setting_area_id": "2",
+            "point": "load"
+          }
+        },
+        {
+          "id": 6,
+          "name": "Oxyzen, CTG",
+          "pivot": {
+            "challan_id": "5",
+            "setting_area_id": "6",
+            "point": "unload"
+          }
+        }
+      ],
+      "tags": [],
+      "challan_log": {
+        "id": 2,
+        "challan_id": "5",
+        "in_time": "2025-10-21 06:55:00",
+        "out_time": "2025-10-22 06:55:00",
+        "start_km": "1210.00",
+        "end_km": "1222.00",
+        "fuel_qty": "220.00"
+      },
+      "created_info": {
+        "id": 2,
+        "first_name": "Tanvir",
+        "full_name": "Tanvir "
+      },
+      "updated_info": {
+        "id": 2,
+        "first_name": "Tanvir",
+        "full_name": "Tanvir "
+      }
+    },
+    {
+      "id": 6,
+      "encrypt": "68f64fd581ec1",
+      "parent_id": null,
+      "type": "deposit",
+      "client_id": "2",
+      "department_id": "2",
+      "vendor_id": null,
+      "trip_id": "oct25-1",
+      "challan_number": "121212",
+      "coach_number": null,
+      "start_date_time": "2025-10-20 00:00:00",
+      "unload_date_time": "2025-10-23 00:00:00",
+      "account_take_date_time": null,
+      "box": "0.00",
+      "weight": "0.00",
+      "unit_id": null,
+      "goods": "About goods",
+      "buyer_name": null,
+      "buyer_code": null,
+      "order_no": null,
+      "depu_change_bill": "0.00",
+      "gate_pass_no": null,
+      "lock_no": null,
+      "load_point_reach_time": null,
+      "note": "Note optional sdsdsd",
+      "note_color": null,
+      "booking_agent_contract_amount": null,
+      "duty_id": "1",
+      "qty": "1200",
+      "client_bill": "none",
+      "vendor_bill": "none",
+      "archive": "no",
+      "ba_id": null,
+      "company_id": "1",
+      "created_by": "2",
+      "updated_by": "2",
+      "created_at": "2025-10-20T15:05:57.000000Z",
+      "updated_at": "2025-10-20T15:06:44.000000Z",
+      "deleted_at": null,
+      "general_expenses_sum_amount": null,
+      "oil_expenses_sum_amount": null,
+      "staff_bills_sum_amount": null,
+      "client_bills_sum_amount": "2242424.00",
+      "client_payments_sum_amount": null,
+      "vendor_bill_owns_sum_amount": "242424.00",
+      "vendor_payment_owns_sum_amount": null,
+      "vendor_bills_sum_amount": null,
+      "vendor_payments_sum_amount": null,
+      "general_expenses": [],
+      "has_child": false,
+      "child_own_vendor_payment_sum": 0,
+      "parent_trip": null,
+      "own_vehicle": null,
+      "rental_vehicle":  {
+        "id": 2,
+        "challan_id": "5",
+        "vehicle_id": "3",
+        "driver_id": "3",
+        "helper_id": "6",
+        "vehicle_type_id": "5",
+        "vehicle_size_id": "1",
+        "vehicle_info": {
+          "id": 3,
+          "number_plate": "DHK-2222"
+        },
+        "driver_info": {
+          "id": 3,
+          "name": "Salim Hossain",
+          "phone": "01714078743"
+        },
+        "helper_info": {
+          "id": 6,
+          "name": "Sohan",
+          "phone": "01714078743"
+        },
+        "type_info": {
+          "id": 5,
+          "name": "Jeep"
+        },
+        "size_info": {
+          "id": 1,
+          "name": "7 Feet"
+        }
+      },
+      "duty_info": {
+        "id": 1,
+        "name": "ISD"
+      },
+      "client_info": {
+        "id": 2,
+        "encrypt": "68b292ce75e56",
+        "sort": "1",
+        "name": "Client name 2",
+        "phone": "01714078743",
+        "address": "\u09e8\u09ed\u09ea, \u09a4\u09c7\u099c\u0997\u09be\u0981\u0993 \u0987\u09a8\u09cd\u09a1\u09be\u09b8\u09cd\u099f\u09cd\u09b0\u09bf\u09df\u09be\u09b2 \u098f\u09b0\u09bf\u09df\u09be, \u09a2\u09be\u0995\u09be",
+        "note": null,
+        "status": "active",
+        "balance": "0.00",
+        "date": null,
+        "report_name": "akij_plastic",
+        "challan_number_req": "no",
+        "box_qty_req": "no",
+        "company_id": "1",
+        "created_by": "1",
+        "updated_by": null,
+        "created_at": null,
+        "updated_at": null,
+        "deleted_at": null
+      },
+      "dept_info": {
+        "id": 2,
+        "name": "Dept. 2"
+      },
+      "client_bills": [
+        {
+          "id": 7,
+          "encrypt": "68f64fd5c41e0",
+          "purposeable_type": "challans",
+          "purposeable_id": "5",
+          "client_id": "2",
+          "bill_id": "3",
+          "voucher_number": "989898",
+          "date_time": "2025-10-20 00:00:00",
+          "qty": null,
+          "amount": "2121212.00",
+          "note": "fghgfhgh",
+          "company_id": "1",
+          "created_by": "2",
+          "updated_by": null,
+          "created_at": "2025-10-20T15:05:57.000000Z",
+          "updated_at": "2025-10-20T15:05:57.000000Z",
+          "deleted_at": null,
+          "bill_info": {
+            "id": 3,
+            "name": "Fuel cost"
+          }
+        },
+        {
+          "id": 8,
+          "encrypt": "68f64fd5c546c",
+          "purposeable_type": "challans",
+          "purposeable_id": "5",
+          "client_id": "2",
+          "bill_id": "2",
+          "voucher_number": "989898",
+          "date_time": "2025-10-20 00:00:00",
+          "qty": null,
+          "amount": "121212.00",
+          "note": "cgfdgdfgdfg",
+          "company_id": "1",
+          "created_by": "2",
+          "updated_by": null,
+          "created_at": "2025-10-20T15:05:57.000000Z",
+          "updated_at": "2025-10-20T15:05:57.000000Z",
+          "deleted_at": null,
+          "bill_info": {
+            "id": 2,
+            "name": "Demurrage"
+          }
+        }
+      ],
+      "client_payments": [],
+      "vendor_bill_owns": [
+        {
+          "id": 1,
+          "encrypt": "68f64fd5c2071",
+          "purposeable_type": "challans",
+          "purposeable_id": "5",
+          "bill_id": "2",
+          "voucher_number": "voucher number",
+          "date_time": "2025-10-20 00:00:00",
+          "amount": "121212.00",
+          "note": "zxczxczxcxzcxzc",
+          "company_id": "1",
+          "created_by": "2",
+          "updated_by": null,
+          "created_at": "2025-10-20T15:05:57.000000Z",
+          "updated_at": "2025-10-20T15:05:57.000000Z",
+          "deleted_at": null,
+          "bill_info": {
+            "id": 2,
+            "name": "Demurrage"
+          }
+        },
+        {
+          "id": 2,
+          "encrypt": "68f64fd5c32d7",
+          "purposeable_type": "challans",
+          "purposeable_id": "5",
+          "bill_id": "4",
+          "voucher_number": "voucher number",
+          "date_time": "2025-10-20 00:00:00",
+          "amount": "121212.00",
+          "note": "zxcxzcxzcxzcxzc",
+          "company_id": "1",
+          "created_by": "2",
+          "updated_by": null,
+          "created_at": "2025-10-20T15:05:57.000000Z",
+          "updated_at": "2025-10-20T15:05:57.000000Z",
+          "deleted_at": null,
+          "bill_info": {
+            "id": 4,
+            "name": "Extra kilometer"
+          }
+        }
+      ],
+      "vendor_payment_owns": [],
+      "vendor_bills": [],
+      "vendor_payments": [],
+      "staff_bills": [],
+      "staff_payments": [],
+      "oil_expenses": [],
+      "unit_info": null,
+      "points": [
+        {
+          "id": 2,
+          "name": "Savar, DHK",
+          "pivot": {
+            "challan_id": "5",
+            "setting_area_id": "2",
+            "point": "load"
+          }
+        },
+        {
+          "id": 6,
+          "name": "Oxyzen, CTG",
+          "pivot": {
+            "challan_id": "5",
+            "setting_area_id": "6",
+            "point": "unload"
+          }
+        }
+      ],
+      "tags": [],
+      "challan_log": null,
+      "created_info": {
+        "id": 2,
+        "first_name": "Tanvir",
+        "full_name": "Tanvir "
+      },
+      "updated_info": {
+        "id": 2,
+        "first_name": "Tanvir",
+        "full_name": "Tanvir "
+      }
+    }
+  ]
+}

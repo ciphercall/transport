@@ -1,0 +1,14 @@
+{
+  "id": "আইডি",
+  "accountClass": "অ্যাকাউন্ট শ্রেণি",
+  "className": "শ্রেণির নাম",
+  "description": "বিবরণ",
+  "addAccountClass": "অ্যাকাউন্ট শ্রেণি যোগ করুন",
+  "enterClassName": "শ্রেণির নাম লিখুন",
+  "descriptionPlaceholder": "বিস্তারিত বিবরণ লিখুন",
+  "create": "তৈরি করুন",
+  "export": "এক্সপোর্ট করুন",
+  "manageAccountClass": "অ্যাকাউন্ট শ্রেণি ব্যবস্থাপনা",
+  "createdSuccess": "অ্যাকাউন্ট শ্রেণি সফলভাবে যোগ করা হয়েছে!",
+  "somethingWentWrong": "কিছু সমস্যা হয়েছে!"
+}

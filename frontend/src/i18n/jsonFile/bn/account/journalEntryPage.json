@@ -1,0 +1,82 @@
+{
+  "title": "জার্নাল এন্ট্রি অনুসন্ধান",
+  "select": "নির্বাচন করুন",
+  "noOptions": "কোনো অপশন পাওয়া যায়নি",
+  "notAvailable": "প্রযোজ্য নয়",
+  "filters": {
+    "journalNo": "জার্নাল নম্বর",
+    "company": "কোম্পানি",
+    "debitHead": "ডেবিট খাত",
+    "creditHead": "ক্রেডিট খাত",
+    "status": "অবস্থা",
+    "startDate": "শুরুর তারিখ",
+    "endDate": "শেষ তারিখ"
+  },
+  "statuses": {
+    "pending": "অপেক্ষমাণ",
+    "approved": "অনুমোদিত",
+    "rejected": "প্রত্যাখ্যাত"
+  },
+  "actions": {
+    "search": "অনুসন্ধান",
+    "reset": "রিসেট",
+    "print": "প্রিন্ট",
+    "add": "জার্নাল এন্ট্রি যোগ করুন",
+    "view": "দেখুন",
+    "update": "আপডেট করুন",
+    "goBack": "ফিরে যান"
+  },
+  "noData": "কোনো তথ্য পাওয়া যায়নি",
+  "print": {
+    "title": "জার্নাল এন্ট্রি প্রতিবেদন",
+    "preparedBy": "প্রস্তুতকারী",
+    "approvedBy": "অনুমোদনকারী"
+  },
+  "form": {
+    "title": "জার্নাল তৈরি করুন",
+    "total": "মোট",
+    "entries": "এন্ট্রিসমূহ",
+    "fields": {
+      "date": "তারিখ"
+    },
+    "placeholders": {
+      "selectCompany": "কোম্পানি নির্বাচন করুন",
+      "selectSubgroup": "উপ-গ্রুপ নির্বাচন করুন",
+      "selectLedger": "লেজার নির্বাচন করুন"
+    },
+    "table": {
+      "debit": "ডেবিট",
+      "credit": "ক্রেডিট",
+      "chequeDetails": "চেকের বিবরণ",
+      "journalDate": "জার্নালের তারিখ"
+    },
+    "actions": {
+      "create": "জার্নাল তৈরি করুন"
+    },
+    "messages": {
+      "requiredFields": "সব আবশ্যক ঘর পূরণ করুন।",
+      "addAtLeastOne": "অন্তত একটি জার্নাল এন্ট্রি যোগ করুন।"
+    }
+  },
+  "columns": {
+    "status": "অবস্থা",
+    "id": "আইডি",
+    "voucherNo": "ভাউচার নম্বর",
+    "company": "কোম্পানি",
+    "debitSubGroup": "ডেবিট উপ-গ্রুপ",
+    "debitLedger": "ডেবিট লেজার",
+    "creditSubGroup": "ক্রেডিট উপ-গ্রুপ",
+    "creditLedger": "ক্রেডিট লেজার",
+    "amount": "পরিমাণ",
+    "voucherDate": "ভাউচারের তারিখ",
+    "transactionAndReference": "লেনদেন নম্বর ও রেফারেন্স",
+    "transaction": "লেনদেন",
+    "reference": "রেফারেন্স",
+    "chequeNoAndDate": "চেক নম্বর ও তারিখ",
+    "chequeNo": "চেক নম্বর",
+    "chequeDate": "চেকের তারিখ",
+    "note": "নোট",
+    "authorizedBy": "অনুমোদনকারী",
+    "action": "কার্যক্রম"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "title": "যানবাহনের পণ্য",
+  "vehicle_type": "যানবাহনের ধরন",
+  "category": "ক্যাটাগরি",
+  "sub_category": "সাব-ক্যাটাগরি",
+  "child_category": "চাইল্ড ক্যাটাগরি",
+  "product": "পণ্য",
+  "select_vehicle_type": "যানবাহনের ধরন নির্বাচন করুন...",
+  "select_category": "ক্যাটাগরি নির্বাচন করুন...",
+  "select_sub_category": "সাব-ক্যাটাগরি নির্বাচন করুন...",
+  "select_child_category": "চাইল্ড ক্যাটাগরি নির্বাচন করুন...",
+  "select_product": "পণ্য নির্বাচন করুন...",
+  "submit": "জমা দিন",
+  "product_added": "পণ্যগুলো সফলভাবে সংরক্ষিত হয়েছে!",
+  "save_failed": "পণ্য সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।",
+  "product_exists": "পণ্যটি ইতোমধ্যে যোগ করা হয়েছে",
+  "load_failed": "{{type}}-এর তথ্য লোড করা যায়নি।",
+  "remove_product": "পণ্য সরান",
+  "quantity": "পরিমাণ",
+  "no_products": "কোনো পণ্য পাওয়া যায়নি"
+}

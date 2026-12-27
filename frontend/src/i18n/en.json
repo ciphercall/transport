@@ -1,0 +1,21 @@
+{
+  "welcome": "Welcome",
+  "language": "Language",
+  "hello_user": "Hello, {{name}}!",
+  "sideSettings": {
+    "themeCustomizer": "Theme Customizer",
+    "customizeHint": "Customize & Preview in Real Time",
+    "storeRequest": "Store Request Sidebar",
+    "settlement": "Settlement Sidebar",
+    "maintenance": "Maintenance Sidebar",
+    "quick": "Quick Settings",
+    "movements": "Movements Sidebar"
+    ,"skin": "Skin", "default": "Default", "bordered": "Bordered", "theme": "Theme",
+    "light": "Light", "dark": "Dark", "semiDark": "Semi Dark", "rtl": "RTL",
+    "contentWidth": "Content Width", "fullWidth": "Full Width", "boxed": "Boxed",
+    "menuLayout": "Menu Layout", "vertical": "Vertical", "horizontal": "Horizontal",
+    "menuCollapsed": "Menu Collapsed", "menuHidden": "Menu Hidden", "navbarType": "Navbar Type",
+    "footerType": "Footer Type", "sticky": "Sticky", "static": "Static", "floating": "Floating", "hidden": "Hidden",
+    "quickItems": { "tripAdd": "Trip Add", "maintenance": "Maintenance", "supplierBill": "Supplier Bill", "customerBill": "Customer Bill", "suspense": "Suspense" }
+  }
+}

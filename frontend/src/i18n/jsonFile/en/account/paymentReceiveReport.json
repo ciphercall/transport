@@ -1,0 +1,59 @@
+{
+  "title": "Search Payment Receive Report",
+  "select": "Select Option",
+  "noOptions": "No options found",
+  "filters": {
+    "company": "Company",
+    "receiveType": "Receive Type",
+    "dealer": "Dealer",
+    "paymentFor": "Payment For",
+    "bank": "Bank",
+    "status": "Status",
+    "startDate": "Start Date",
+    "endDate": "End Date"
+  },
+  "receiveTypes": {
+    "dealer": "Dealer",
+    "employee": "Employee",
+    "vendor": "Vendor"
+  },
+  "statuses": {
+    "pending": "Pending",
+    "approved": "Approved",
+    "rejected": "Rejected"
+  },
+  "actions": {
+    "search": "Search",
+    "reset": "Reset",
+    "print": "Print",
+    "goBack": "Go Back"
+  },
+  "selectFilterAlert": "Please select at least one filter before searching.",
+  "noData": "No data found",
+  "notAvailable": "N/A",
+  "print": {
+    "title": "Payment Receive Report",
+    "companyAndVoucher": "Company & Voucher",
+    "bankInfo": "Bank Info",
+    "transactionAndReference": "Transaction & Reference Info",
+    "voucherShort": "V",
+    "total": "Total"
+  },
+  "table": {
+    "id": "ID",
+    "voucherNo": "Voucher No",
+    "company": "Company",
+    "paymentFor": "Payment For",
+    "chartHeadName": "Chart Head Name",
+    "receiveDate": "Receive Date",
+    "bank": "Bank",
+    "amount": "Amount",
+    "transaction": "Transaction",
+    "chequeInfo": "Cheque Info",
+    "note": "Note",
+    "transactionId": "TRX ID",
+    "reference": "Ref",
+    "chequeNo": "Cheque No",
+    "chequeDate": "Cheque Date"
+  }
+}

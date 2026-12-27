@@ -1,0 +1,238 @@
+.np-panel {
+  --surface: #fff;
+  --base: #f5faf9;
+  --edge: #d8e8e4;
+  --text: #163a34;
+  --sub: #526963;
+  --mint: #067254;
+  --amber: #995810;
+  background: var(--base);
+  color: var(--text);
+  border: 1px solid var(--edge);
+  border-radius: 16px;
+  overflow: hidden;
+  margin: 16px 0;
+  font-size: 14px;
+  line-height: 1.45;
+}
+.dark .np-panel {
+  --surface: #152b33;
+  --base: #0c2028;
+  --edge: #25434a;
+  --text: #ecfaf7;
+  --sub: #adc6c5;
+  --mint: #69e8bd;
+  --amber: #f3bf75;
+}
+.np-panel summary,
+.np-tools,
+.np-stats,
+.np-note,
+.np-note a,
+.np-options label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.np-panel summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 13px 16px;
+}
+.np-panel summary::-webkit-details-marker {
+  display: none;
+}
+.np-panel > summary {
+  background: linear-gradient(105deg, #10b98120, transparent);
+  font-size: 15px;
+  flex-wrap: wrap;
+}
+.np-panel strong {
+  font-weight: 600;
+}
+.np-panel svg {
+  width: 17px;
+  height: 17px;
+  flex: none;
+  stroke-width: 1.8;
+}
+.np-symbol {
+  display: grid;
+  place-items: center;
+  background: color-mix(in srgb, currentColor 13%, transparent);
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  color: var(--mint);
+}
+.np-panel > summary .np-symbol {
+  box-shadow: 0 0 16px #0ed59025;
+}
+.np-panel .np-chevron {
+  color: var(--sub);
+  transition: transform 0.2s;
+}
+.np-panel:not([open]) > summary .np-chevron,
+.np-card:not([open]) > summary .np-chevron {
+  transform: rotate(-90deg);
+}
+.np-stats,
+.np-total,
+.np-note a {
+  margin-left: auto;
+}
+.np-stats span,
+.np-total {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--mint);
+  background: #10b98118;
+  border-radius: 20px;
+  padding: 4px 10px;
+}
+.np-stats .np-missing {
+  color: var(--amber);
+  background: #eaa63814;
+}
+.np-body {
+  padding: 0 16px 16px;
+  border-top: 1px solid var(--edge);
+}
+.np-tools,
+.np-note {
+  font-size: 13px;
+  color: var(--sub);
+  padding: 13px 0;
+  justify-content: space-between;
+}
+.np-action,
+.np-note a {
+  font-weight: 600;
+  color: var(--mint);
+  font-size: 13px;
+  white-space: nowrap;
+}
+.np-action:hover,
+.np-note a:hover {
+  text-decoration: underline;
+}
+.np-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 445px), 1fr));
+  gap: 12px;
+  align-items: start;
+}
+.np-card {
+  background: var(--surface);
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+}
+.np-card[data-group="trip"] .np-symbol {
+  color: #489bec;
+}
+.np-card[data-group="maintenance"] .np-symbol {
+  color: #aa82ed;
+}
+.np-card summary {
+  padding: 10px 12px;
+}
+.np-total {
+  background: var(--base);
+  color: var(--sub);
+}
+.np-options {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  max-height: 16rem;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  border-top: 1px solid var(--edge);
+  padding: 6px;
+  display: grid;
+  gap: 2px;
+}
+.np-options label {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  margin: 0;
+  padding: 9px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--text);
+}
+.np-options label:has(:disabled) {
+  color: var(--sub);
+  cursor: not-allowed;
+}
+.np-options label:has(:checked),
+.np-options label:has(:enabled):hover,
+.np-panel summary:hover {
+  background-color: #10b98112;
+}
+.np-options input {
+  accent-color: #059669;
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+.np-lock {
+  margin-left: auto;
+  color: var(--amber);
+}
+.np-panel .np-lock svg {
+  width: 15px;
+  height: 15px;
+}
+.np-options button {
+  grid-column: 1 / -1;
+  justify-self: end;
+  margin: 4px 10px;
+}
+.np-note {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  padding-bottom: 0;
+}
+.np-note > svg {
+  color: var(--amber);
+}
+.np-note span {
+  flex: 1;
+  min-width: min(220px, 100%);
+}
+.np-note a {
+  gap: 5px;
+}
+@media (max-width: 680px) {
+  .np-panel > summary {
+    padding: 12px;
+    gap: 7px;
+    font-size: 14px;
+  }
+  .np-panel > summary .np-chevron {
+    margin-left: auto;
+  }
+  .np-stats {
+    order: 1;
+    width: 100%;
+    gap: 6px;
+  }
+  .np-body {
+    padding: 0 10px 12px;
+  }
+  .np-note a {
+    margin-left: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .np-body,
+  .np-options {
+    animation: np-show 0.2s ease-out;
+  }
+}
+@keyframes np-show {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}

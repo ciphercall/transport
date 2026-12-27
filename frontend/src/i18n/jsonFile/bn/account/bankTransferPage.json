@@ -1,0 +1,152 @@
+{
+  "searchTitle": "ব্যাংক ট্রান্সফার তথ্য অনুসন্ধান",
+  "statusUpdateTitle": "ব্যাংক ট্রান্সফারের অবস্থা হালনাগাদ",
+  "loading": "লোড হচ্ছে...",
+  "notAvailable": "প্রযোজ্য নয়",
+  "fields": {
+    "btInfoId": "ব্যাংক ট্রান্সফার আইডি",
+    "transferMode": "ট্রান্সফারের মাধ্যম",
+    "status": "অবস্থা",
+    "startDate": "শুরুর তারিখ",
+    "endDate": "শেষের তারিখ"
+  },
+  "actions": {
+    "selectOption": "একটি অপশন নির্বাচন করুন",
+    "search": "অনুসন্ধান",
+    "reset": "রিসেট",
+    "print": "প্রিন্ট",
+    "add": "ব্যাংক ট্রান্সফার যোগ করুন",
+    "details": "বিস্তারিত",
+    "update": "হালনাগাদ",
+    "delete": "মুছুন",
+    "goBack": "ফিরে যান",
+    "addItem": "যোগ করুন",
+    "create": "তৈরি করুন"
+  },
+  "statuses": {
+    "approved": "অনুমোদিত",
+    "declined": "প্রত্যাখ্যাত",
+    "pending": "অপেক্ষমাণ"
+  },
+  "transferModes": {
+    "Cash": "নগদ",
+    "Online Banking": "অনলাইন ব্যাংকিং",
+    "Online Transfer": "অনলাইন ট্রান্সফার",
+    "Mobile Banking": "মোবাইল ব্যাংকিং",
+    "Pay Order": "পে-অর্ডার",
+    "Check": "চেক",
+    "DD": "ডিমান্ড ড্রাফট",
+    "TT": "টেলিগ্রাফিক ট্রান্সফার"
+  },
+  "columns": {
+    "id": "আইডি",
+    "btrId": "বিটিআর আইডি",
+    "transferDate": "ট্রান্সফারের তারিখ",
+    "bankFrom": "যে ব্যাংক থেকে",
+    "bankTo": "যে ব্যাংকে",
+    "transferType": "ট্রান্সফারের ধরন",
+    "transferPurpose": "ট্রান্সফারের উদ্দেশ্য",
+    "transferMode": "ট্রান্সফারের মাধ্যম",
+    "transactionId": "লেনদেন আইডি",
+    "chequeNo": "চেক নং",
+    "chequeDate": "চেকের তারিখ",
+    "amount": "পরিমাণ",
+    "note": "নোট",
+    "authBy": "অনুমোদন তথ্য",
+    "status": "অবস্থা",
+    "action": "কার্যক্রম"
+  },
+  "details": {
+    "title": "ব্যাংক ট্রান্সফারের বিস্তারিত",
+    "btrId": "ব্যাংক ট্রান্সফার আইডি",
+    "bankFrom": "যে ব্যাংক থেকে",
+    "transferPurpose": "ট্রান্সফারের উদ্দেশ্য",
+    "chequeNo": "চেক নং",
+    "transactionId": "লেনদেন আইডি",
+    "note": "নোট",
+    "entryBy": "এন্ট্রি করেছেন",
+    "transferDate": "ট্রান্সফারের তারিখ",
+    "bankTo": "যে ব্যাংকে",
+    "transferMode": "ট্রান্সফারের মাধ্যম",
+    "chequeDate": "চেকের তারিখ",
+    "transferType": "ট্রান্সফারের ধরন",
+    "amount": "পরিমাণ",
+    "approvedBy": "অনুমোদনকারী"
+  },
+  "messages": {
+    "statusUpdated": "অবস্থা সফলভাবে হালনাগাদ হয়েছে।",
+    "updated": "ব্যাংক ট্রান্সফার সফলভাবে হালনাগাদ হয়েছে",
+    "error": "কিছু সমস্যা হয়েছে।",
+    "deleteConfirm": "আপনি কি নিশ্চিতভাবে এই ব্যাংক ট্রান্সফারটি মুছতে চান?",
+    "created": "ব্যাংক ট্রান্সফার সফলভাবে যোগ হয়েছে।"
+  },
+  "print": {
+    "title": "ব্যাংক ট্রান্সফার",
+    "noData": "কোনো তথ্য পাওয়া যায়নি"
+  },
+  "purposes": {
+    "Salary": "বেতন",
+    "Personal": "ব্যক্তিগত"
+  },
+  "transferTypes": {
+    "Salary Transfer": "বেতন ট্রান্সফার",
+    "Fee Payment": "ফি পরিশোধ",
+    "Interbank Transfer": "আন্তঃব্যাংক ট্রান্সফার"
+  },
+  "supplements": {
+    "salesPoint": "সেলস পয়েন্ট",
+    "notSalesPoint": "সেলস পয়েন্ট নয়"
+  },
+  "update": {
+    "title": "ব্যাংক ট্রান্সফার তথ্য হালনাগাদ করুন"
+  },
+  "create": {
+    "title": "ব্যাংক ট্রান্সফার তৈরি করুন",
+    "fields": {
+      "btrId": "ব্যাংক ট্রান্সফার আইডি",
+      "transferDate": "ট্রান্সফারের তারিখ",
+      "fromBank": "যে ব্যাংক থেকে",
+      "toBank": "যে ব্যাংকে",
+      "balance": "ব্যালেন্স",
+      "transferPurpose": "ট্রান্সফারের উদ্দেশ্য",
+      "transferMode": "ট্রান্সফারের মাধ্যম",
+      "transferType": "ট্রান্সফারের ধরন",
+      "note": "নোট",
+      "chequeNo": "চেক নং",
+      "chequeDate": "চেকের তারিখ",
+      "transactionId": "লেনদেন আইডি",
+      "amount": "পরিমাণ"
+    },
+    "placeholders": {
+      "fromBank": "উৎস ব্যাংক নির্বাচন করুন",
+      "toBank": "গন্তব্য ব্যাংক নির্বাচন করুন",
+      "balance": "ব্যাংক ব্যালেন্স",
+      "transferPurpose": "ট্রান্সফারের উদ্দেশ্য নির্বাচন করুন",
+      "transferMode": "ট্রান্সফারের মাধ্যম নির্বাচন করুন",
+      "transferType": "ট্রান্সফারের ধরন নির্বাচন করুন",
+      "note": "নোট লিখুন",
+      "chequeNo": "চেক নম্বর লিখুন",
+      "chequeDate": "চেকের তারিখ নির্বাচন করুন",
+      "transactionId": "লেনদেন আইডি লিখুন",
+      "amount": "পরিমাণ লিখুন"
+    },
+    "columns": {
+      "sl": "ক্রমিক",
+      "fromBank": "যে ব্যাংক থেকে",
+      "toBank": "যে ব্যাংকে",
+      "purpose": "উদ্দেশ্য",
+      "mode": "মাধ্যম",
+      "date": "তারিখ",
+      "chequeInfo": "চেকের তথ্য",
+      "transactionId": "লেনদেন আইডি",
+      "amount": "পরিমাণ",
+      "remove": "সরান"
+    },
+    "history": {
+      "title": "ইতিহাস",
+      "journalEntry": "জার্নাল এন্ট্রি",
+      "makeJournal": "জার্নাল তৈরি",
+      "description": "প্রধান শাখা থেকে একটি ম্যানুয়াল জার্নাল এন্ট্রি তৈরি করা হয়েছে।"
+    }
+  }
+}

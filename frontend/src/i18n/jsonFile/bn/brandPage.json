@@ -1,0 +1,15 @@
+{
+  "id": "আইডি",
+  "brand": "ব্র্যান্ড",
+  "brandName": "ব্র্যান্ডের নাম",
+  "contactNumber": "যোগাযোগের নম্বর",
+  "description": "বিবরণ",
+  "addBrand": "ব্র্যান্ড যোগ করুন",
+  "create": "তৈরি করুন",
+  "manageBrand": "ব্র্যান্ড ব্যবস্থাপনা",
+  "enterBrandName": "ব্র্যান্ডের নাম লিখুন",
+  "enterContactNumber": "যোগাযোগের নম্বর লিখুন",
+  "descriptionPlaceholder": "বিস্তারিত বিবরণ লিখুন",
+  "createdSuccess": "ব্র্যান্ড সফলভাবে যোগ করা হয়েছে!",
+  "somethingWentWrong": "কিছু সমস্যা হয়েছে!"
+}

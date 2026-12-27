@@ -1,0 +1,20 @@
+{
+  "id": "ID",
+  "accountGroup": "Account Group",
+  "groupName": "Group Name",
+  "accountClass": "Account Class",
+  "description": "Description",
+  "action": "Action",
+  "addAccountGroup": "Add Account Group",
+  "updateAccountGroup": "Update Account Group",
+  "enterGroupName": "Enter group name",
+  "selectClass": "Select account class",
+  "descriptionPlaceholder": "Enter description details",
+  "create": "Create",
+  "update": "Update",
+  "export": "Export",
+  "manageAccountGroups": "Manage Account Groups",
+  "createdSuccess": "Account group added successfully!",
+  "updatedSuccess": "Account group updated successfully!",
+  "somethingWentWrong": "Something went wrong!"
+}

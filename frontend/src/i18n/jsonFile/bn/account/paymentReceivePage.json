@@ -1,0 +1,190 @@
+{
+  "searchTitle": "পেমেন্ট গ্রহণ তথ্য অনুসন্ধান",
+  "manageTitle": "পেমেন্ট গ্রহণ ব্যবস্থাপনা",
+  "statusUpdateTitle": "পেমেন্ট গ্রহণের অবস্থা হালনাগাদ",
+  "notAvailable": "প্রযোজ্য নয়",
+  "noData": "দেখানোর জন্য কোনো রেকর্ড নেই",
+  "placeholders": {
+    "select": "নির্বাচন করুন..."
+  },
+  "fields": {
+    "voucherNo": "ভাউচার নং",
+    "dealer": "ডিলার",
+    "company": "কোম্পানি",
+    "paymentFor": "যার জন্য পেমেন্ট",
+    "paymentType": "পেমেন্টের ধরন",
+    "status": "অবস্থা",
+    "startDate": "শুরুর তারিখ",
+    "endDate": "শেষের তারিখ"
+  },
+  "actions": {
+    "search": "অনুসন্ধান",
+    "reset": "রিসেট",
+    "print": "প্রিন্ট",
+    "add": "পেমেন্ট গ্রহণ যোগ করুন",
+    "view": "দেখুন",
+    "update": "হালনাগাদ",
+    "delete": "মুছুন",
+    "goBack": "ফিরে যান"
+  },
+  "statuses": {
+    "pending": "অপেক্ষমাণ",
+    "approved": "অনুমোদিত",
+    "rejected": "প্রত্যাখ্যাত"
+  },
+  "columns": {
+    "status": "অবস্থা",
+    "id": "আইডি",
+    "voucher": "ভাউচার",
+    "companyPaymentFor": "কোম্পানি ও পেমেন্টের উদ্দেশ্য",
+    "dealer": "ডিলার",
+    "bank": "ব্যাংক",
+    "amount": "পরিমাণ",
+    "transactionDetails": "লেনদেনের বিস্তারিত",
+    "paymentInfo": "পেমেন্টের তথ্য",
+    "note": "নোট",
+    "authBy": "অনুমোদন তথ্য",
+    "action": "কার্যক্রম"
+  },
+  "labels": {
+    "voucherNo": "ভাউচার নং",
+    "voucherDate": "ভাউচারের তারিখ",
+    "company": "কোম্পানি",
+    "paymentFor": "পেমেন্টের উদ্দেশ্য",
+    "receiveType": "গ্রহণের ধরন",
+    "paymentMode": "পেমেন্টের মাধ্যম",
+    "invoiceType": "ইনভয়েসের ধরন",
+    "transactionNo": "লেনদেন নং",
+    "reference": "রেফারেন্স",
+    "chequeNo": "চেক নং",
+    "date": "তারিখ"
+  },
+  "bulk": {
+    "title": "একাধিক অবস্থার হালনাগাদ",
+    "selectOption": "একটি অপশন নির্বাচন করুন",
+    "updating": "হালনাগাদ হচ্ছে...",
+    "updateStatus": "অবস্থা হালনাগাদ"
+  },
+  "messages": {
+    "selectRecordStatus": "অন্তত একটি রেকর্ড ও একটি অবস্থা নির্বাচন করুন।",
+    "statusesUpdated": "অবস্থাগুলো সফলভাবে হালনাগাদ হয়েছে।",
+    "statusUpdateError": "অবস্থা হালনাগাদে ত্রুটি:",
+    "statusUpdated": "অবস্থা সফলভাবে হালনাগাদ হয়েছে।",
+    "error": "কিছু সমস্যা হয়েছে।",
+    "deleteConfirm": "আপনি কি নিশ্চিতভাবে এই পেমেন্ট গ্রহণটি মুছতে চান?"
+  },
+  "unknown": "অজানা",
+  "paymentModes": {
+    "Cash": "নগদ",
+    "Bank Transfer": "ব্যাংক ট্রান্সফার",
+    "Cheque": "চেক",
+    "Check": "চেক",
+    "Online Banking": "অনলাইন ব্যাংকিং",
+    "Online Transfer": "অনলাইন ট্রান্সফার",
+    "Mobile Banking": "মোবাইল ব্যাংকিং",
+    "Pay Order": "পে-অর্ডার",
+    "DD": "ডিমান্ড ড্রাফট",
+    "TT": "টেলিগ্রাফিক ট্রান্সফার"
+  },
+  "print": {
+    "title": "পেমেন্ট গ্রহণ",
+    "voucherShort": "ভাউচার",
+    "total": "মোট",
+    "noData": "কোনো তথ্য পাওয়া যায়নি",
+    "preparedBy": "প্রস্তুতকারী",
+    "approvedBy": "অনুমোদনকারী",
+    "columns": {
+      "sn": "ক্রমিক",
+      "companyVoucher": "কোম্পানি ও ভাউচার",
+      "paymentFor": "পেমেন্টের উদ্দেশ্য",
+      "dealer": "ডিলার",
+      "amount": "পরিমাণ",
+      "bankInfo": "ব্যাংকের তথ্য",
+      "voucherDate": "ভাউচারের তারিখ",
+      "receiveType": "গ্রহণের ধরন",
+      "invoiceType": "ইনভয়েসের ধরন",
+      "paymentMode": "পেমেন্টের মাধ্যম",
+      "transactionReference": "লেনদেন ও রেফারেন্স",
+      "cheque": "চেক"
+    }
+  },
+  "create": {
+    "title": "পেমেন্ট গ্রহণ তৈরি করুন",
+    "selectInvoice": "ইনভয়েস নির্বাচন করুন",
+    "fields": {
+      "voucherNo": "ভাউচার নং",
+      "voucherDate": "ভাউচারের তারিখ",
+      "company": "কোম্পানি",
+      "paymentFor": "পেমেন্টের উদ্দেশ্য",
+      "receiverType": "পেমেন্ট গ্রহণকারীর ধরন",
+      "selectReceiver": "গ্রহণকারী নির্বাচন করুন",
+      "balance": "ব্যালেন্স",
+      "invoiceType": "ইনভয়েসের ধরন",
+      "paymentMode": "পেমেন্টের মাধ্যম",
+      "paymentType": "পেমেন্টের ধরন",
+      "reference": "রেফারেন্স",
+      "amount": "পরিমাণ",
+      "chequeNo": "চেক নং",
+      "chequeDate": "চেকের তারিখ",
+      "transactionId": "লেনদেন আইডি",
+      "note": "নোট"
+    },
+    "placeholders": {
+      "date": "তারিখ লিখুন",
+      "company": "কোম্পানি নির্বাচন করুন",
+      "paymentFor": "পেমেন্টের উদ্দেশ্য নির্বাচন করুন",
+      "receiverType": "গ্রহণকারীর ধরন নির্বাচন করুন",
+      "invoiceType": "ইনভয়েসের ধরন নির্বাচন করুন",
+      "paymentMode": "পেমেন্টের মাধ্যম নির্বাচন করুন",
+      "paymentType": "পেমেন্টের ধরন নির্বাচন করুন",
+      "note": "নোট লিখুন"
+    },
+    "receiverTypes": {
+      "dealer": "ডিলারের কাছ থেকে গ্রহণ",
+      "employee": "কর্মচারীর কাছ থেকে গ্রহণ",
+      "vendor": "ভেন্ডরের কাছ থেকে গ্রহণ"
+    },
+    "invoiceTypes": {
+      "withVoucher": "ভাউচারসহ ইনভয়েস",
+      "withoutVoucher": "ভাউচার ছাড়া ইনভয়েস"
+    },
+    "actions": {
+      "add": "যোগ করুন",
+      "save": "সংরক্ষণ করুন"
+    },
+    "columns": {
+      "sl": "ক্রমিক",
+      "id": "আইডি",
+      "invoiceDate": "ইনভয়েসের তারিখ",
+      "dueDate": "পরিশোধের তারিখ",
+      "products": "পণ্যসমূহ",
+      "saleId": "বিক্রয় আইডি",
+      "totalAmount": "মোট পরিমাণ",
+      "receiverType": "গ্রহণকারীর ধরন",
+      "receiverName": "গ্রহণকারীর নাম",
+      "voucherDate": "ভাউচারের তারিখ",
+      "invoiceType": "ইনভয়েসের ধরন",
+      "paymentFor": "পেমেন্টের উদ্দেশ্য",
+      "paymentMode": "পেমেন্টের মাধ্যম",
+      "paymentType": "পেমেন্টের ধরন",
+      "transactionId": "লেনদেন আইডি",
+      "chequeNo": "চেক নং",
+      "chequeDate": "চেকের তারিখ",
+      "remove": "সরান"
+    },
+    "messages": {
+      "addEntry": "অন্তত একটি পেমেন্ট গ্রহণ এন্ট্রি যোগ করুন।",
+      "created": "পেমেন্ট গ্রহণ সফলভাবে যোগ হয়েছে।",
+      "createError": "পেমেন্ট গ্রহণ যোগ করা যায়নি।",
+      "requiredFields": "যোগ করার আগে সব আবশ্যক ঘর পূরণ করুন।",
+      "entryAdded": "পেমেন্ট গ্রহণ এন্ট্রি যোগ হয়েছে।",
+      "entryRemoved": "পেমেন্ট গ্রহণ এন্ট্রি সরানো হয়েছে।"
+    },
+    "history": {
+      "title": "ইতিহাস",
+      "journalEntry": "জার্নাল এন্ট্রি",
+      "makeJournal": "জার্নাল তৈরি",
+      "description": "প্রধান শাখা থেকে একটি ম্যানুয়াল জার্নাল এন্ট্রি তৈরি করা হয়েছে।"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "user": "ব্যবহারকারী",
+  "notAvailable": "তথ্য নেই",
+  "employeeId": "কর্মচারী আইডি",
+  "company": "কোম্পানি",
+  "department": "বিভাগ",
+  "contactInformation": "যোগাযোগের তথ্য",
+  "email": "ইমেইল",
+  "phone": "ফোন",
+  "location": "ঠিকানা",
+  "emailNotAvailable": "ইমেইল দেওয়া নেই",
+  "phoneNotAvailable": "ফোন নম্বর দেওয়া নেই",
+  "addressNotAvailable": "ঠিকানা দেওয়া নেই",
+  "userOverview": "ব্যবহারকারীর সারসংক্ষেপ",
+  "profileImage": "{{name}}-এর প্রোফাইল",
+  "userProfile": "ব্যবহারকারীর প্রোফাইল",
+  "editProfile": "প্রোফাইল সম্পাদনা",
+  "months": [
+    "জানু",
+    "ফেব্রু",
+    "মার্চ",
+    "এপ্রিল",
+    "মে",
+    "জুন",
+    "জুলাই",
+    "আগস্ট",
+    "সেপ্টে",
+    "অক্টো",
+    "নভে",
+    "ডিসে"
+  ]
+}

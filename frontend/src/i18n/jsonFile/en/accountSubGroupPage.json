@@ -1,0 +1,20 @@
+{
+  "id": "ID",
+  "accountSubGroup": "Account Sub Group",
+  "subGroupName": "Sub Group Name",
+  "group": "Group",
+  "description": "Description",
+  "action": "Action",
+  "addAccountSubGroup": "Add Account Sub Group",
+  "updateAccountSubGroup": "Update Account Sub Group",
+  "enterSubGroupName": "Enter sub group name",
+  "selectGroup": "Select group",
+  "descriptionPlaceholder": "Enter description",
+  "create": "Create",
+  "update": "Update",
+  "export": "Export",
+  "manageAccountSubGroups": "Manage Account Sub Groups",
+  "createdSuccess": "Account sub group added successfully!",
+  "updatedSuccess": "Account sub group updated successfully!",
+  "somethingWentWrong": "Something went wrong!"
+}

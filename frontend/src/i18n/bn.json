@@ -1,0 +1,21 @@
+{
+  "welcome": "স্বাগতম",
+  "language": "ভাষা",
+  "hello_user": "হ্যালো, {{name}}!",
+  "sideSettings": {
+    "themeCustomizer": "থিম কাস্টমাইজার",
+    "customizeHint": "রিয়েল টাইমে কাস্টমাইজ ও প্রিভিউ করুন",
+    "storeRequest": "স্টোর অনুরোধ সাইডবার",
+    "settlement": "নিষ্পত্তি সাইডবার",
+    "maintenance": "রক্ষণাবেক্ষণ সাইডবার",
+    "quick": "দ্রুত সেটিংস",
+    "movements": "মুভমেন্ট সাইডবার"
+    ,"skin": "স্কিন", "default": "ডিফল্ট", "bordered": "বর্ডারযুক্ত", "theme": "থিম",
+    "light": "লাইট", "dark": "ডার্ক", "semiDark": "সেমি ডার্ক", "rtl": "আরটিএল",
+    "contentWidth": "কনটেন্টের প্রস্থ", "fullWidth": "পূর্ণ প্রস্থ", "boxed": "বক্সড",
+    "menuLayout": "মেনু লেআউট", "vertical": "উল্লম্ব", "horizontal": "অনুভূমিক",
+    "menuCollapsed": "মেনু সংকুচিত", "menuHidden": "মেনু লুকানো", "navbarType": "নেভবারের ধরন",
+    "footerType": "ফুটারের ধরন", "sticky": "স্টিকি", "static": "স্ট্যাটিক", "floating": "ফ্লোটিং", "hidden": "লুকানো",
+    "quickItems": { "tripAdd": "ট্রিপ যোগ", "maintenance": "রক্ষণাবেক্ষণ", "supplierBill": "সরবরাহকারী বিল", "customerBill": "গ্রাহক বিল", "suspense": "সাসপেন্স" }
+  }
+}

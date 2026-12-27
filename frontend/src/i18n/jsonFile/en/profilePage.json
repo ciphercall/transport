@@ -1,0 +1,32 @@
+{
+  "user": "User",
+  "notAvailable": "N/A",
+  "employeeId": "Employee ID",
+  "company": "Company",
+  "department": "Department",
+  "contactInformation": "Contact Information",
+  "email": "Email",
+  "phone": "Phone",
+  "location": "Location",
+  "emailNotAvailable": "Email not available",
+  "phoneNotAvailable": "Phone not available",
+  "addressNotAvailable": "Address not available",
+  "userOverview": "User Overview",
+  "profileImage": "{{name}}'s profile",
+  "userProfile": "User profile",
+  "editProfile": "Edit profile",
+  "months": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+  ]
+}

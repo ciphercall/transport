@@ -1,0 +1,102 @@
+{
+  "searchTitle": "ব্যাংক তালিকা অনুসন্ধান",
+  "addTitle": "ব্যাংক তালিকা যোগ করুন",
+  "updateTitle": "ব্যাংক তালিকা হালনাগাদ",
+  "manageTitle": "ব্যাংক তালিকা ব্যবস্থাপনা",
+  "statusUpdateTitle": "ব্যাংক তালিকার অবস্থা হালনাগাদ",
+  "loading": "লোড হচ্ছে...",
+  "cash": "নগদ",
+  "notCash": "নগদ নয়",
+  "mobileBanking": "মোবাইল ব্যাংকিং",
+  "notMobileBanking": "মোবাইল ব্যাংকিং নয়",
+  "columns": {
+    "id": "আইডি",
+    "company": "কোম্পানি",
+    "bankInfo": "ব্যাংকের তথ্য",
+    "balance": "ব্যালেন্স",
+    "accountType": "হিসাবের ধরন",
+    "branch": "শাখা",
+    "accountHolder": "হিসাবধারী",
+    "routingNo": "রাউটিং নং",
+    "isCash": "নগদ কি না",
+    "isMobileBanking": "মোবাইল ব্যাংকিং কি না",
+    "phone": "ফোন",
+    "address": "ঠিকানা",
+    "note": "নোট",
+    "createdBy": "তৈরি করেছেন",
+    "status": "অবস্থা",
+    "action": "কার্যক্রম"
+  },
+  "fields": {
+    "bankName": "ব্যাংকের নাম",
+    "bankBranch": "ব্যাংক শাখা",
+    "accountType": "হিসাবের ধরন",
+    "accountNumber": "হিসাব নম্বর",
+    "status": "অবস্থা",
+    "company": "কোম্পানি",
+    "isMobileBanking": "মোবাইল ব্যাংকিং",
+    "isCash": "নগদ হিসাব",
+    "bankMobileName": "ব্যাংক/মোবাইল ব্যাংকের নাম",
+    "openingBalance": "প্রারম্ভিক ব্যালেন্স",
+    "shortName": "ব্যাংকের সংক্ষিপ্ত নাম",
+    "bankAddress": "ব্যাংকের ঠিকানা",
+    "routingNo": "রাউটিং নং",
+    "accountHolder": "হিসাবধারী",
+    "accountMobileNo": "হিসাব/মোবাইল নম্বর",
+    "contactNo": "যোগাযোগ নম্বর",
+    "note": "নোট"
+  },
+  "placeholders": {
+    "bankMobileName": "ব্যাংক/মোবাইল ব্যাংকের নাম লিখুন",
+    "openingBalance": "প্রারম্ভিক ব্যালেন্স লিখুন",
+    "shortName": "ব্যাংকের সংক্ষিপ্ত নাম লিখুন",
+    "bankBranch": "ব্যাংক শাখা লিখুন",
+    "bankAddress": "ব্যাংকের ঠিকানা লিখুন",
+    "routingNo": "রাউটিং নম্বর লিখুন",
+    "accountHolder": "হিসাবধারীর নাম লিখুন",
+    "accountNo": "হিসাব নম্বর লিখুন",
+    "contactNo": "যোগাযোগ নম্বর লিখুন",
+    "note": "নোটের বিস্তারিত লিখুন"
+  },
+  "actions": {
+    "selectOption": "একটি অপশন নির্বাচন করুন",
+    "search": "অনুসন্ধান",
+    "reset": "রিসেট",
+    "print": "প্রিন্ট",
+    "create": "তৈরি করুন",
+    "details": "বিস্তারিত",
+    "update": "হালনাগাদ",
+    "delete": "মুছুন",
+    "goBack": "ফিরে যান"
+  },
+  "statuses": {
+    "active": "সক্রিয়",
+    "inactive": "নিষ্ক্রিয়"
+  },
+  "accountTypes": {
+    "Cash": "নগদ",
+    "Mobile Banking": "মোবাইল ব্যাংকিং",
+    "Current Account": "চলতি হিসাব",
+    "Savings Account": "সঞ্চয়ী হিসাব",
+    "Loan Account": "ঋণ হিসাব"
+  },
+  "messages": {
+    "added": "ব্যাংক তালিকা সফলভাবে যোগ হয়েছে।",
+    "updated": "ব্যাংক তালিকা সফলভাবে হালনাগাদ হয়েছে।",
+    "statusUpdated": "অবস্থা সফলভাবে হালনাগাদ হয়েছে।",
+    "error": "কিছু সমস্যা হয়েছে।",
+    "deleteConfirm": "আপনি কি নিশ্চিতভাবে এই ব্যাংক তালিকাটি মুছতে চান?"
+  },
+  "details": {
+    "title": "ব্যাংক তালিকার বিস্তারিত"
+  },
+  "notAvailable": "প্রযোজ্য নয়",
+  "print": {
+    "title": "ব্যাংক তালিকা",
+    "totalBalance": "মোট ব্যালেন্স",
+    "loading": "তথ্য লোড হচ্ছে...",
+    "noData": "কোনো তথ্য পাওয়া যায়নি",
+    "preparedBy": "প্রস্তুতকারী",
+    "approvedBy": "অনুমোদনকারী"
+  }
+}

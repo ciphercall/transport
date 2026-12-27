@@ -1,0 +1,20 @@
+{
+  "id": "আইডি",
+  "accountGroup": "অ্যাকাউন্ট গ্রুপ",
+  "groupName": "গ্রুপের নাম",
+  "accountClass": "অ্যাকাউন্ট শ্রেণি",
+  "description": "বিবরণ",
+  "action": "কার্যক্রম",
+  "addAccountGroup": "অ্যাকাউন্ট গ্রুপ যোগ করুন",
+  "updateAccountGroup": "অ্যাকাউন্ট গ্রুপ হালনাগাদ করুন",
+  "enterGroupName": "গ্রুপের নাম লিখুন",
+  "selectClass": "অ্যাকাউন্ট শ্রেণি নির্বাচন করুন",
+  "descriptionPlaceholder": "বিস্তারিত বিবরণ লিখুন",
+  "create": "তৈরি করুন",
+  "update": "হালনাগাদ করুন",
+  "export": "এক্সপোর্ট করুন",
+  "manageAccountGroups": "অ্যাকাউন্ট গ্রুপ ব্যবস্থাপনা",
+  "createdSuccess": "অ্যাকাউন্ট গ্রুপ সফলভাবে যোগ করা হয়েছে!",
+  "updatedSuccess": "অ্যাকাউন্ট গ্রুপ সফলভাবে হালনাগাদ করা হয়েছে!",
+  "somethingWentWrong": "কিছু সমস্যা হয়েছে!"
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Vehicle Products",
+  "vehicle_type": "Vehicle Type",
+  "category": "Category",
+  "sub_category": "Sub Category",
+  "child_category": "Child Category",
+  "product": "Product",
+  "select_vehicle_type": "Select vehicle type...",
+  "select_category": "Select category...",
+  "select_sub_category": "Select sub category...",
+  "select_child_category": "Select child category...",
+  "select_product": "Select product...",
+  "submit": "Submit",
+  "product_added": "Products saved successfully!",
+  "save_failed": "Failed to save products. Please try again.",
+  "product_exists": "Product already added",
+  "load_failed": "Failed to load {{type}} data.",
+  "remove_product": "Remove product",
+  "quantity": "Quantity",
+  "no_products": "No products found"
+}

@@ -1,0 +1,197 @@
+.nt-tools,
+.nt-footer,
+.nt-key,
+.nt-panel .nt-add {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.nt-tools,
+.nt-footer {
+  flex-wrap: wrap;
+  padding-top: 14px;
+}
+.nt-tools input {
+  flex: 1;
+  min-width: min(230px, 100%);
+}
+.nt-panel input,
+.nt-panel select {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--edge);
+  border-radius: 9px;
+  padding: 9px 12px;
+  font-size: 14px;
+}
+.nt-panel select {
+  padding-right: 32px;
+  text-transform: capitalize;
+}
+.nt-panel button {
+  font-weight: 600;
+  color: var(--mint);
+  padding: 7px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+.nt-panel button:hover {
+  background: #10b98118;
+}
+.nt-panel button:disabled {
+  opacity: 0.45;
+}
+.nt-panel .nt-add {
+  background: #047857;
+  color: white;
+  padding: 10px 14px;
+}
+.nt-panel .nt-add:hover {
+  background: #06684e;
+}
+.nt-panel .nt-delete {
+  color: #be123c;
+}
+.dark .nt-panel .nt-delete {
+  color: #fda4af;
+}
+.nt-scroll {
+  overflow: auto;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  margin-top: 14px;
+}
+.nt-panel table {
+  width: 100%;
+  text-align: left;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 14px;
+}
+.nt-panel th,
+.nt-panel td {
+  padding: 10px 14px;
+  white-space: nowrap;
+}
+.nt-panel th {
+  background: #10b98112;
+  color: var(--sub);
+  font-size: 13px;
+}
+.nt-panel td {
+  border-top: 1px solid var(--edge);
+}
+.nt-panel tr:hover td {
+  background: #10b98108;
+}
+.nt-panel :is(td, th):last-child {
+  text-align: right;
+}
+.nt-panel code,
+.nt-footer,
+.nt-dialog small {
+  color: var(--sub);
+  font-size: 13px;
+}
+.nt-ready,
+.nt-pending {
+  padding: 4px 9px;
+  border-radius: 16px;
+  background: #10b98118;
+  color: var(--mint);
+  font-size: 12px;
+}
+.nt-pending {
+  color: var(--amber);
+  background: #eaa63815;
+}
+.nt-footer button:first-of-type {
+  margin-left: auto;
+}
+.nt-dialog {
+  padding: 22px;
+  width: min(440px, 100%);
+  overflow-wrap: anywhere;
+}
+.nt-dialog form {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+}
+.nt-key {
+  margin-top: 8px;
+}
+.nt-key input {
+  flex: 1;
+  min-width: 0;
+}
+.nt-tools .nt-picker {
+  flex: 1 1 260px;
+  min-width: 0;
+  text-transform: none;
+}
+.nt-tools select {
+  max-width: 100%;
+}
+.nt-tools input[type="search"] {
+  max-width: 360px;
+  margin-left: auto;
+}
+.nt-modules {
+  flex: 0 1 245px;
+  min-width: 0;
+}
+.nt-tools .nt-select__control {
+  background: var(--surface);
+  border: 1px solid var(--edge);
+  border-radius: 9px;
+  min-height: 42px;
+  padding: 0 11px;
+  cursor: text;
+}
+.nt-tools .nt-select__control--is-focused {
+  border-color: var(--mint);
+}
+.nt-tools .nt-select__placeholder,
+.nt-tools .nt-select__indicators {
+  color: var(--sub);
+}
+.nt-tools .nt-select__indicators {
+  gap: 8px;
+  cursor: pointer;
+}
+.nt-tools .nt-select__input-container input {
+  padding: 0 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+.nt-select__menu-portal .nt-select__menu {
+  background: white;
+  color: #163a34;
+  font-size: 14px;
+  border-radius: 12px;
+  box-shadow: 0 10px 35px #0003;
+  overflow: hidden;
+  margin: 5px 0;
+  border: 1px solid #659c8f50;
+}
+.dark .nt-select__menu-portal .nt-select__menu {
+  background: #152b33;
+  color: #ecfaf7;
+}
+.nt-select__menu .nt-select__group-heading {
+  padding: 10px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  background: #10b98118;
+}
+.nt-select__menu .nt-select__option,
+.nt-select__menu .nt-select__menu-notice {
+  padding: 9px 14px;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.nt-select__menu .nt-select__option--is-focused,
+.nt-select__menu .nt-select__option--is-selected {
+  background: #10b98135;
+}

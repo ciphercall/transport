@@ -1,0 +1,184 @@
+.vehicle-issue-summary-report .vehicle-issue-table th,
+.vehicle-issue-summary-report .vehicle-issue-table td,
+.vehicle-issue-summary-table > thead > tr > th,
+.vehicle-issue-summary-table > tbody > tr > td,
+.vehicle-issue-summary-table > tfoot > tr > td {
+  border: 1px solid #64748b;
+  padding: 5px;
+  vertical-align: middle;
+}
+
+.vehicle-issue-summary-report .vehicle-issue-table th,
+.vehicle-issue-summary-report .vehicle-issue-table tfoot {
+  background: #f1f5f9;
+  font-weight: 600;
+}
+
+@media print {
+  .vehicle-issue-summary-table > thead > tr > th,
+  .vehicle-issue-summary-table > tbody > tr > td,
+  .vehicle-issue-summary-table > tfoot > tr > td,
+  .vehicle-issue-summary-report .vehicle-issue-table th,
+  .vehicle-issue-summary-report .vehicle-issue-table td {
+    padding: 1px 3px !important;
+    line-height: 1.15;
+  }
+
+  .vehicle-issue-summary-report > p {
+    margin-bottom: 2px;
+    line-height: 1.15;
+  }
+
+  .vehicle-issue-summary-report {
+    min-width: 0 !important;
+    padding: 0 !important;
+    color: #0f172a !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .vehicle-issue-summary-report .vehicle-issue-table {
+    font-size: 10px;
+  }
+
+  .vehicle-issue-summary-report .vehicle-issue-table tr {
+    break-inside: avoid;
+  }
+}
+
+.maintenance-issue-lines {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  color: #0f172a;
+}
+.maintenance-issue-lines th,
+.maintenance-issue-lines td {
+  border: 1px solid #94a3b8;
+  padding: 5px;
+  vertical-align: top;
+}
+.maintenance-issue-lines th {
+  background: #f1f5f9;
+  font-weight: 600;
+}
+.maintenance-issue-lines .maintenance-number {
+  text-align: right;
+  white-space: nowrap;
+}
+.maintenance-issue-lines .maintenance-issue-info {
+  width: 23%;
+}
+.maintenance-issue-lines .maintenance-item-info {
+  width: 33%;
+  overflow-wrap: anywhere;
+}
+.maintenance-item-meta {
+  font-size: 0.9em;
+  color: #475569;
+}
+.maintenance-return-line {
+  margin-top: 3px;
+  padding-top: 2px;
+  border-top: 1px dashed #94a3b8;
+  font-size: 0.9em;
+}
+@media print {
+  .print-section
+    .maintenance-issue-report
+    > tbody
+    > tr:has(.maintenance-issue-list),
+  .print-section
+    .maintenance-issue-report
+    > tbody
+    > tr:has(.maintenance-issue-list)
+    > td {
+    break-inside: auto;
+    page-break-inside: auto;
+  }
+  .print-section .maintenance-issue-list,
+  .print-section .maintenance-issue-lines {
+    break-inside: auto;
+    page-break-inside: auto;
+  }
+  .print-section .maintenance-issue-lines th,
+  .print-section .maintenance-issue-lines td {
+    font-size: 8px !important;
+    padding: 3px !important;
+    line-height: 1.2 !important;
+  }
+  .print-section .maintenance-issue-lines tbody > tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .print-section .maintenance-issue-lines thead {
+    display: table-header-group;
+  }
+  .print-section .maintenance-issue-report > tfoot {
+    display: table-row-group;
+  }
+  .print-section .maintenance-item-meta,
+  .print-section .maintenance-return-line,
+  .print-section .maintenance-issue-lines small {
+    font-size: 7px !important;
+  }
+}
+
+@media print {
+  html:has(.maintenance-issue-report),
+  body:has(.maintenance-issue-report) {
+    height: auto !important;
+    min-height: 0 !important;
+  }
+  .print-section:has(.maintenance-issue-report) .receipt-container > .flex {
+    align-items: start;
+    flex-wrap: wrap;
+    gap: 3px;
+  }
+}
+
+.maintenance-issue-lines td {
+  line-height: 1.25;
+}
+.maintenance-issue-info > div,
+.maintenance-item-info > div {
+  margin: 0;
+  line-height: 1.25;
+}
+.maintenance-issue-info strong,
+.maintenance-item-info strong {
+  font-size: 11px;
+}
+.maintenance-issue-info {
+  font-size: 11px;
+  background: #f8fafc;
+}
+.maintenance-issue-lines tfoot,
+.maintenance-report-totals {
+  background: #e2e8f0;
+  font-weight: 700;
+}
+.maintenance-issue-lines tfoot td {
+  vertical-align: middle;
+}
+.maintenance-issue-lines
+  td:not(.maintenance-issue-info):not(.maintenance-item-info) {
+  text-align: right;
+}
+.maintenance-issue-lines tfoot td:first-child {
+  text-align: left;
+}
+@media print {
+  .maintenance-issue-lines .maintenance-issue-info strong,
+  .maintenance-issue-lines .maintenance-item-info strong {
+    font-size: 8px !important;
+  }
+  .print-section .maintenance-issue-lines tfoot {
+    display: table-row-group;
+  }
+  .print-section .maintenance-issue-report > tfoot > tr > td {
+    font-size: 10px !important;
+    padding: 3px !important;
+    font-weight: 700;
+  }
+}

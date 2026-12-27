@@ -1,0 +1,15 @@
+{
+  "id": "ID",
+  "brand": "Brand",
+  "brandName": "Brand Name",
+  "contactNumber": "Contact Number",
+  "description": "Description",
+  "addBrand": "Add Brand",
+  "create": "Create",
+  "manageBrand": "Manage Brands",
+  "enterBrandName": "Enter brand name",
+  "enterContactNumber": "Enter contact number",
+  "descriptionPlaceholder": "Enter description details",
+  "createdSuccess": "Brand added successfully!",
+  "somethingWentWrong": "Something went wrong!"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "আইডি",
+  "paymentType": "পেমেন্টের ধরন",
+  "paymentName": "পেমেন্টের নাম",
+  "note": "মন্তব্য",
+  "action": "কার্যক্রম",
+  "details": "বিস্তারিত",
+  "paymentTypeDetails": "পেমেন্টের ধরনের বিস্তারিত",
+  "addPaymentType": "পেমেন্টের ধরন যোগ করুন",
+  "updatePaymentType": "পেমেন্টের ধরন হালনাগাদ করুন",
+  "update": "হালনাগাদ করুন",
+  "delete": "মুছুন",
+  "create": "তৈরি করুন",
+  "managePaymentType": "পেমেন্টের ধরন ব্যবস্থাপনা",
+  "enterPaymentName": "পেমেন্টের নাম লিখুন",
+  "notePlaceholder": "মন্তব্যের বিস্তারিত লিখুন",
+  "loading": "লোড হচ্ছে...",
+  "createdSuccess": "পেমেন্টের ধরন সফলভাবে যোগ করা হয়েছে!",
+  "updatedSuccess": "পেমেন্টের ধরন সফলভাবে হালনাগাদ করা হয়েছে!",
+  "somethingWentWrong": "কিছু সমস্যা হয়েছে!",
+  "deleteConfirm": "আপনি কি নিশ্চিতভাবে এই পেমেন্টের ধরনটি মুছতে চান?"
+}

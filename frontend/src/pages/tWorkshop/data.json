@@ -1,0 +1,27 @@
+{
+  "id": 4,
+  "workshop_name": "hello world",
+  "workshop_type": "company",
+  "company": {
+    "id": 7,
+    "nameEn": "Fair Farms"
+  },
+  "sector": {
+    "id": 1,
+    "name": "Bosila"
+  },
+  "address": "qwqw",
+  "division_name": "qwqwq",
+  "district_name": "qwqw",
+  "thana_name": "qwqw",
+  "latitude": "1212.000000",
+  "longitude": "1212.000000",
+  "contact_person": "qwqw",
+  "contact_phone": "qwqw",
+  "contact_email": "superadmin@gmail.com",
+  "note": null,
+  "cr_by": "Super Admin",
+  "app_by": null,
+  "status": "active",
+  "created_at": "2026-02-14 10:18"
+}

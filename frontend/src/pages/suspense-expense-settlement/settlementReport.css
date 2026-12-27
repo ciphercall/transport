@@ -1,0 +1,499 @@
+.settlement-report {
+  color: #182235;
+  background: white;
+  padding: 24px;
+  font-size: 13px;
+  line-height: 1.35;
+}
+.settlement-report h1 {
+  color: #182235;
+  text-align: center;
+  font-size: 17px;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-bottom: 1px solid #cbd5e1;
+  padding-bottom: 4px;
+  margin-bottom: 10px;
+}
+.settlement-grid {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.settlement-basic {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.settlement-four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.settlement-two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+.settlement-info {
+  overflow-wrap: anywhere;
+}
+.settlement-info > span {
+  display: block;
+  font-size: 0.9em;
+}
+.settlement-info > strong {
+  font-weight: 500;
+}
+.settlement-section {
+  margin-top: 10px;
+}
+.settlement-section h3 {
+  color: #182235;
+  font-size: 1em;
+  font-weight: 600;
+  text-transform: uppercase;
+  border-bottom: 1px solid #cbd5e1;
+  margin-bottom: 6px;
+  padding-bottom: 2px;
+}
+.settlement-table-scroll {
+  overflow-x: auto;
+}
+.settlement-report table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.95em;
+}
+.settlement-report th,
+.settlement-report td {
+  border: 1px solid #bfc3c9;
+  padding: 4px 5px;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.settlement-report th {
+  background: #f1f2f4;
+  font-weight: 600;
+}
+.settlement-report td:last-child,
+.settlement-report th:last-child {
+  text-align: right;
+  white-space: nowrap;
+}
+.settlement-report tfoot {
+  font-weight: 600;
+}
+.settlement-report .settlement-empty {
+  text-align: center;
+  color: #64748b;
+}
+.settlement-summary > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 3px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+.settlement-summary dd {
+  text-align: right;
+  white-space: nowrap;
+}
+.settlement-ledgers {
+  margin-top: 8px;
+  display: grid;
+  gap: 5px;
+}
+.settlement-signatures {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+  text-align: center;
+}
+.settlement-signatures span {
+  display: block;
+  border-top: 1px solid #94a3b8;
+  margin: 0 10px 6px;
+}
+.settlement-audit {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px solid #cbd5e1;
+  margin-top: 10px;
+  padding-top: 8px;
+  font-size: 0.85em;
+  color: #64748b;
+}
+.settlement-audit > :last-child {
+  text-align: right;
+}
+@media screen and (max-width: 700px) {
+  .settlement-report {
+    padding: 12px;
+  }
+  .settlement-basic,
+  .settlement-four,
+  .settlement-two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .settlement-report table {
+    min-width: 540px;
+  }
+  .settlement-signatures {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 30px;
+  }
+}
+
+/* Screen follows the trip detail cards; print keeps the compact paper layout. */
+@media screen {
+  .settlement-screen {
+    background: rgb(6 78 59 / 0.05);
+    color: #1f2937;
+    padding: 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    line-height: 1.3;
+  }
+  .settlement-screen > .settlement-grid,
+  .settlement-screen > .settlement-section:nth-of-type(-n + 3) {
+    background: rgb(16 185 129 / 0.2);
+    padding: 10px;
+    border-radius: 6px;
+    margin: 0 0 10px;
+  }
+  .settlement-screen .settlement-basic,
+  .settlement-screen > .settlement-section:first-of-type .settlement-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .settlement-screen .settlement-grid {
+    gap: 10px;
+  }
+  .settlement-screen .settlement-info > span {
+    font-size: 12px;
+  }
+  .settlement-screen .settlement-info > strong {
+    font-size: 13px;
+    font-weight: 500;
+  }
+  .settlement-screen .settlement-section {
+    margin-top: 10px;
+  }
+  .settlement-screen .settlement-section h3 {
+    color: #334155;
+    font-size: 13px;
+    line-height: 1.25;
+    font-weight: 600;
+    padding-bottom: 3px;
+    margin: 0 0 5px;
+    border-color: #94a3b8;
+  }
+  .settlement-screen table {
+    font-size: 13px;
+  }
+  .settlement-screen th,
+  .settlement-screen td {
+    padding: 3px 6px;
+    border-color: #94a3b8;
+  }
+  .settlement-screen th {
+    background: #e2e8f0;
+    color: #1e293b;
+  }
+  .settlement-screen tfoot {
+    background: rgb(16 185 129 / 0.08);
+  }
+  .settlement-screen .settlement-two {
+    background: transparent;
+    padding: 0;
+    gap: 10px;
+  }
+  .settlement-screen .settlement-summary > div {
+    padding: 2px 0;
+    border-color: #94a3b8;
+  }
+  .settlement-screen .settlement-two > .settlement-section:last-child {
+    border: 1px solid #94a3b8;
+    border-radius: 4px;
+    padding: 6px;
+  }
+  .settlement-screen .settlement-signatures {
+    display: none;
+  }
+  .settlement-screen .settlement-audit {
+    font-size: 13px;
+    padding-top: 8px;
+    margin-top: 10px;
+  }
+  .dark .settlement-screen {
+    background: rgb(20 83 45 / 0.2);
+    color: #f1f5f9;
+  }
+  .dark .settlement-screen .settlement-section h3 {
+    color: #cbd5e1;
+  }
+  .dark .settlement-screen th {
+    background: #334155;
+    color: #e2e8f0;
+  }
+  .dark .settlement-screen th,
+  .dark .settlement-screen td {
+    border-color: #64748b;
+  }
+  .dark .settlement-screen .settlement-empty {
+    color: #94a3b8;
+  }
+  .dark .settlement-screen .settlement-audit {
+    color: #94a3b8;
+  }
+  .dark .settlement-screen .settlement-summary > div {
+    border-color: #64748b;
+  }
+}
+@media screen and (max-width: 900px) {
+  .settlement-screen {
+    padding: 12px;
+  }
+  .settlement-screen .settlement-basic,
+  .settlement-screen .settlement-four,
+  .settlement-screen > .settlement-section:first-of-type .settlement-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .settlement-screen .settlement-two {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .settlement-screen table {
+    min-width: 640px;
+  }
+}
+
+/* Paper positions mirror the trip report: vehicle left, fuel right. */
+.settlement-vehicle-fuel {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 8px;
+}
+.settlement-vehicle-fuel > div:first-child > .settlement-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.settlement-fuel-inset .settlement-section {
+  margin-top: 0;
+}
+.settlement-fuel-inset .settlement-section h3 {
+  text-transform: none;
+  border: 0;
+  margin-bottom: 2px;
+}
+.settlement-fuel-inset table {
+  font-size: 0.9em;
+}
+
+/* Scoped print rules explicitly reset the app's heading line heights. */
+.settlement-print-pair {
+  display: contents;
+}
+@media print {
+  html:has(.settlement-report),
+  body:has(.settlement-report) {
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  @page {
+    size: A4 portrait;
+    margin: 5mm;
+  }
+  .settlement-report {
+    padding: 0 !important;
+    margin: 0 !important;
+    color: #182235 !important;
+    background: white !important;
+    font-size: 9px !important;
+    line-height: 1.22 !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .settlement-report *,
+  .settlement-report p,
+  .settlement-report h1,
+  .settlement-report h3 {
+    line-height: 1.22 !important;
+  }
+  .settlement-report h1,
+  .settlement-report h3,
+  .settlement-report p,
+  .settlement-report dl,
+  .settlement-report dd {
+    margin-top: 0 !important;
+  }
+  .settlement-report > div:first-child {
+    padding: 0 0 4px !important;
+    margin-bottom: 4px !important;
+    min-height: 0 !important;
+  }
+  .settlement-report > div:first-child > p:first-child {
+    font-size: 15px !important;
+    margin-bottom: 3px !important;
+  }
+  .settlement-report > div:first-child p {
+    font-size: 8px !important;
+    margin: 2px 0 0 !important;
+  }
+  .settlement-report h1 {
+    color: #182235 !important;
+    font-size: 11px !important;
+    padding-bottom: 2px !important;
+    margin-bottom: 4px !important;
+  }
+  .settlement-report .settlement-section {
+    margin-top: 7px !important;
+    min-width: 0;
+  }
+  .settlement-report .settlement-section h3 {
+    color: #182235 !important;
+    font-size: 9px !important;
+    padding: 0 0 2px !important;
+    margin: 0 0 4px !important;
+    break-after: avoid;
+  }
+  .settlement-report .settlement-grid {
+    gap: 5px;
+    margin-bottom: 4px;
+  }
+  .settlement-report .settlement-info > span {
+    font-size: 8px;
+  }
+  .settlement-report table {
+    font-size: 8.5px !important;
+    min-width: 0 !important;
+  }
+  .settlement-report th,
+  .settlement-report td {
+    padding: 3px 4px !important;
+    font-size: inherit !important;
+  }
+  .settlement-report tr,
+  .settlement-signatures,
+  .settlement-audit {
+    break-inside: avoid;
+  }
+  .settlement-report thead {
+    display: table-header-group;
+  }
+  .settlement-report tfoot {
+    display: table-row-group;
+  }
+  .settlement-table-scroll {
+    overflow: visible;
+  }
+  .settlement-vehicle-fuel {
+    gap: 7px;
+    break-inside: avoid;
+  }
+  .settlement-fuel-inset .settlement-section {
+    margin-top: 0 !important;
+  }
+  .settlement-report .settlement-summary > div {
+    padding: 2px 0;
+    gap: 6px;
+  }
+  .settlement-report .settlement-summary dd {
+    margin: 0;
+  }
+  .settlement-report .settlement-two {
+    gap: 10px;
+  }
+  .settlement-report .settlement-two > .settlement-section:last-child {
+    border: 1px solid #94a3b8;
+    border-radius: 3px;
+    padding: 4px;
+  }
+  .settlement-print-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    align-items: start;
+  }
+  .settlement-print-pair > :only-child {
+    grid-column: 1 / -1;
+  }
+  .settlement-advance-pair {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  }
+  .settlement-advance-pair .settlement-four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .settlement-bills-pair table {
+    font-size: 8px !important;
+  }
+  .settlement-extra-financial {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .settlement-extra-financial .settlement-summary {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 16px;
+  }
+  .settlement-extra-financial .settlement-ledgers {
+    display: flex;
+    gap: 8px;
+    margin-top: 3px;
+    font-size: 8px;
+  }
+  .settlement-report .settlement-signatures {
+    margin-top: 26px;
+    gap: 16px;
+    font-size: 9px;
+  }
+  .settlement-report .settlement-signatures span {
+    margin-bottom: 4px;
+  }
+  .settlement-report .settlement-audit {
+    padding-top: 4px;
+    margin-top: 5px;
+    font-size: 7px;
+  }
+}
+
+@media screen {
+  .settlement-screen .settlement-print-pair:empty {
+    display: none;
+  }
+  .settlement-screen .settlement-extra-financial .settlement-summary {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 12px;
+    font-size: 12px;
+  }
+  .settlement-screen .settlement-extra-financial .settlement-summary > div {
+    flex-wrap: wrap;
+    gap: 2px 6px;
+  }
+  .settlement-screen .settlement-ledgers {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    margin-top: 6px;
+    font-size: 12px;
+  }
+}
+@media screen and (min-width: 1100px) {
+  .settlement-screen .settlement-advance-pair {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+    gap: 12px;
+    align-items: start;
+  }
+  .settlement-screen .settlement-advance-pair .settlement-four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media screen and (max-width: 600px) {
+  .settlement-screen .settlement-extra-financial .settlement-summary {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media screen {
+  .settlement-screen .settlement-extra-financial {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

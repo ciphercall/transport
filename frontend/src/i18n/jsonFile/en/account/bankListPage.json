@@ -1,0 +1,102 @@
+{
+  "searchTitle": "Search Bank List",
+  "addTitle": "Add Bank List",
+  "updateTitle": "Update Bank List",
+  "manageTitle": "Manage Bank List",
+  "statusUpdateTitle": "Bank List Status Update",
+  "loading": "Loading...",
+  "cash": "Cash",
+  "notCash": "Not Cash",
+  "mobileBanking": "Mobile Banking",
+  "notMobileBanking": "Not Mobile Banking",
+  "columns": {
+    "id": "ID",
+    "company": "Company",
+    "bankInfo": "Bank Info",
+    "balance": "Balance",
+    "accountType": "Account Type",
+    "branch": "Branch",
+    "accountHolder": "Account Holder",
+    "routingNo": "Routing No",
+    "isCash": "Is Cash",
+    "isMobileBanking": "Is Mobile Banking",
+    "phone": "Phone",
+    "address": "Address",
+    "note": "Note",
+    "createdBy": "Created By",
+    "status": "Status",
+    "action": "Action"
+  },
+  "fields": {
+    "bankName": "Bank Name",
+    "bankBranch": "Bank Branch",
+    "accountType": "Account Type",
+    "accountNumber": "Account Number",
+    "status": "Status",
+    "company": "Company",
+    "isMobileBanking": "Is Mobile Banking",
+    "isCash": "Is Cash",
+    "bankMobileName": "Bank/Mobile Bank Name",
+    "openingBalance": "Opening Balance",
+    "shortName": "Bank Short Name",
+    "bankAddress": "Bank Address",
+    "routingNo": "Routing No",
+    "accountHolder": "Account Holder",
+    "accountMobileNo": "Account/Mobile No",
+    "contactNo": "Contact No",
+    "note": "Note"
+  },
+  "placeholders": {
+    "bankMobileName": "Enter bank/mobile bank name",
+    "openingBalance": "Enter opening balance",
+    "shortName": "Enter bank short name",
+    "bankBranch": "Enter bank branch",
+    "bankAddress": "Enter bank address",
+    "routingNo": "Enter routing no",
+    "accountHolder": "Enter account holder",
+    "accountNo": "Enter account no",
+    "contactNo": "Enter contact no",
+    "note": "Enter note details"
+  },
+  "actions": {
+    "selectOption": "Select Option",
+    "search": "Search",
+    "reset": "Reset",
+    "print": "Print",
+    "create": "Create",
+    "details": "Details",
+    "update": "Update",
+    "delete": "Delete",
+    "goBack": "Go Back"
+  },
+  "statuses": {
+    "active": "Active",
+    "inactive": "Inactive"
+  },
+  "accountTypes": {
+    "Cash": "Cash",
+    "Mobile Banking": "Mobile Banking",
+    "Current Account": "Current Account",
+    "Savings Account": "Savings Account",
+    "Loan Account": "Loan Account"
+  },
+  "messages": {
+    "added": "Bank list added successfully.",
+    "updated": "Bank list updated successfully.",
+    "statusUpdated": "Status updated successfully.",
+    "error": "Something went wrong.",
+    "deleteConfirm": "Are you sure you want to delete this bank list?"
+  },
+  "details": {
+    "title": "Bank List Details"
+  },
+  "notAvailable": "N/A",
+  "print": {
+    "title": "Bank List",
+    "totalBalance": "Total Balance",
+    "loading": "Loading data...",
+    "noData": "No data available",
+    "preparedBy": "Prepared By",
+    "approvedBy": "Approved By"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ID",
+  "paymentType": "Payment Type",
+  "paymentName": "Payment Name",
+  "note": "Note",
+  "action": "Action",
+  "details": "Details",
+  "paymentTypeDetails": "Payment Type Details",
+  "addPaymentType": "Add Payment Type",
+  "updatePaymentType": "Update Payment Type",
+  "update": "Update",
+  "delete": "Delete",
+  "create": "Create",
+  "managePaymentType": "Manage Payment Types",
+  "enterPaymentName": "Enter payment name",
+  "notePlaceholder": "Enter note details",
+  "loading": "Loading...",
+  "createdSuccess": "Payment type added successfully!",
+  "updatedSuccess": "Payment type updated successfully!",
+  "somethingWentWrong": "Something went wrong!",
+  "deleteConfirm": "Are you sure you want to delete this payment type?"
+}

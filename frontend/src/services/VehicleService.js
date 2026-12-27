@@ -1,0 +1,86 @@
+import ServiceBase from "./ServiceBase";
+
+class VehicleService extends ServiceBase {
+  // params = { vehicleNo, vehicleType, status, start, end, page, perPage }
+  async getAll(params = {}) {
+    try {
+      const url = `${this.baseURL}/api/v2/vehicles`;
+      const res = await this.axios.get(url, { params });
+
+      const payload = res?.data || {};
+      const items = Array.isArray(payload?.data)
+        ? payload.data
+        : payload?.data?.data || [];
+
+      const metaSrc = payload?.meta || payload?.data?.meta || {};
+      const meta = {
+        current_page: Number(metaSrc.current_page ?? 1),
+        last_page: Number(metaSrc.last_page ?? 1),
+        total: Number(metaSrc.total ?? (items?.length || 0)),
+        per_page: Number(metaSrc.per_page ?? (items?.length || 0)),
+      };
+
+      return { items, meta };
+    } catch (err) {
+      throw err;
+    }
+  }
+
+  async getOne(id) {
+    try {
+      const url = `${this.baseURL}/api/v2/vehicles/${id}`;
+      const res = await this.axios.get(url);
+
+      return res?.data?.data;
+    } catch (err) {
+      throw err;
+    }
+  }
+
+  async create(payload) {
+    try {
+      const url = `${this.baseURL}/api/v2/vehicles`;
+      const res = await this.axios.post(url, payload, this.multipartConfig);
+
+      return res?.data?.data;
+    } catch (err) {
+      throw err;
+    }
+  }
+
+  async update(id, payload) {
+    try {
+      const url = `${this.baseURL}/api/v2/vehicles/${id}`;
+      const res = await this.axios.post(url, payload, this.multipartConfig);
+
+      return res?.data;
+    } catch (err) {
+      throw err;
+    }
+  }
+
+  async delete(id) {
+    try {
+      const url = `${this.baseURL}/api/v2/vehicles/${id}`;
+      const res = await this.axios.delete(url);
+
+      return res?.data;
+    } catch (err) {
+      throw err;
+    }
+  }
+
+  async updateStatus(id, status) {
+    try {
+      const payload = { status };
+      const url = `${this.baseURL}/api/v2/veh/status/update/${id}`;
+      const res = await this.axios.post(url, payload);
+
+      return res?.data;
+    } catch (err) {
+      throw err;
+    }
+  }
+}
+
+export default VehicleService;

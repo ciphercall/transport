@@ -1,0 +1,17 @@
+{
+  "all": "সব", "in_stock": "স্টকে আছে", "issued": "ইস্যু করা হয়েছে", "returned": "ফেরত এসেছে",
+  "warranty_claimed": "ওয়ারেন্টি দাবি করা হয়েছে", "scrapped": "বাতিল", "reserved": "সংরক্ষিত",
+  "showing_rows": "{{total}}টির মধ্যে {{start}} থেকে {{end}} দেখানো হচ্ছে", "first": "প্রথম", "previous": "আগের", "next": "পরের", "last": "শেষ",
+  "sales_point": "বিক্রয় কেন্দ্র", "not_sales_point": "বিক্রয় কেন্দ্র নয়", "unknown_sector": "অজানা সেক্টর", "unknown_product": "অজানা পণ্য",
+  "search_transport_stocks": "ট্রান্সপোর্ট স্টক অনুসন্ধান", "sector": "সেক্টর", "child_category": "চাইল্ড ক্যাটাগরি", "product": "পণ্য",
+  "serial_no": "সিরিয়াল নম্বর", "search_serial": "সিরিয়াল অনুসন্ধান করুন...", "serial_status": "সিরিয়ালের অবস্থা", "select_sector": "সেক্টর নির্বাচন করুন", "select_child_category": "চাইল্ড ক্যাটাগরি নির্বাচন করুন", "select_product": "পণ্য নির্বাচন করুন", "select_serial_status": "সিরিয়ালের অবস্থা নির্বাচন করুন", "start_date": "শুরুর তারিখ", "end_date": "শেষ তারিখ",
+  "search": "অনুসন্ধান", "reset": "রিসেট", "print": "প্রিন্ট", "stock_info": "স্টকের তথ্য",
+  "total_stock_title": "মোট স্টক (সর্বশেষ ক্লোজিং ব্যালেন্স)", "total_stock_subtitle": "সেক্টর অনুযায়ী পণ্যের সর্বশেষ ক্লোজিং স্টকের সারসংক্ষেপ",
+  "total_issue": "মোট ইস্যু", "total_closing": "মোট ক্লোজিং", "product_wise_summary": "পণ্য অনুযায়ী স্টকের সারসংক্ষেপ", "issue": "ইস্যু", "closing": "ক্লোজিং",
+  "sl": "ক্রমিক", "product_id": "পণ্য আইডি", "issue_qty": "ইস্যু পরিমাণ", "closing_balance": "ক্লোজিং ব্যালেন্স", "total": "মোট",
+  "no_stock_data": "কোনো স্টক তথ্য পাওয়া যায়নি।", "transport_stocks": "ট্রান্সপোর্ট স্টক", "transport_stock_subtitle": "ব্যাচ ও পরিমাণসহ স্টক লেনদেনের বিস্তারিত",
+  "search_prompt": "স্টকের তথ্য দেখতে উপরের ফিল্টার ব্যবহার করে অনুসন্ধান করুন।", "stock_date": "স্টকের তারিখ", "opening_stock": "ওপেনিং স্টক",
+  "quantity_short": "পরিমাণ", "unit_cost": "একক মূল্য", "batch_no": "ব্যাচ নম্বর", "lock": "লক", "receive_short": "রিসিভ",
+  "id": "আইডি", "closing_stock": "ক্লোজিং স্টক", "not_available": "প্রযোজ্য নয়", "go_back": "ফিরে যান", "transport_stock_details": "ট্রান্সপোর্ট স্টকের বিস্তারিত",
+  "date": "তারিখ", "loading": "লোড হচ্ছে...", "no_data_found": "কোনো তথ্য পাওয়া যায়নি", "grand_total": "সর্বমোট"
+}
